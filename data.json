@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T05:30:43.799Z",
+  "updated": "2026-11-29T05:35:25.997Z",
   "season": 33,
   "guilds": [
     {
@@ -7,12 +7,12 @@
       "name": "Sequoia",
       "prefix": "SEQ",
       "level": 270,
-      "xpPercent": 57,
+      "xpPercent": 58,
       "territories": 71,
       "wars": 186789,
-      "raids": 183587,
+      "raids": 183589,
       "season": 33,
-      "rating": 7645721,
+      "rating": 7646766,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -26,7 +26,7 @@
       "wars": 41676,
       "raids": 3603,
       "season": 33,
-      "rating": 5289252,
+      "rating": 5289757,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -40,7 +40,7 @@
       "wars": 249721,
       "raids": 39675,
       "season": 33,
-      "rating": 5075435,
+      "rating": 5076099,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -54,7 +54,7 @@
       "wars": 37852,
       "raids": 33705,
       "season": 33,
-      "rating": 4929208,
+      "rating": 4929642,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -66,9 +66,9 @@
       "xpPercent": 28,
       "territories": 31,
       "wars": 123465,
-      "raids": 25682,
+      "raids": 25684,
       "season": 33,
-      "rating": 4294152,
+      "rating": 4294595,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -80,7 +80,7 @@
       "xpPercent": 55,
       "territories": 0,
       "wars": 187274,
-      "raids": 98824,
+      "raids": 98825,
       "season": 33,
       "rating": 3858402,
       "isCurrentSeason": true,
@@ -94,7 +94,7 @@
       "xpPercent": 1,
       "territories": 0,
       "wars": 748,
-      "raids": 40436,
+      "raids": 40439,
       "season": 33,
       "rating": 2331294,
       "isCurrentSeason": true,
@@ -136,9 +136,9 @@
       "xpPercent": 40,
       "territories": 0,
       "wars": 5324,
-      "raids": 34479,
+      "raids": 34482,
       "season": 33,
-      "rating": 730065,
+      "rating": 730615,
       "isCurrentSeason": true,
       "rank": 10
     },
