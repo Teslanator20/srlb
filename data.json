@@ -1,133 +1,7 @@
 {
-  "updated": "2026-12-01T16:50:34.419Z",
+  "updated": "2026-12-01T16:56:27.797Z",
   "season": 33,
   "guilds": [
-    {
-      "uuid": "ee860b7c-9a1d-49cf-9f19-ab673ba0f23b",
-      "name": "Sequoia",
-      "prefix": "SEQ",
-      "level": 270,
-      "xpPercent": 73,
-      "territories": 62,
-      "wars": 187106,
-      "raids": 183825,
-      "season": 33,
-      "rating": 8257482,
-      "isCurrentSeason": true,
-      "rank": 1
-    },
-    {
-      "uuid": "77fe2851-1e3b-4b78-9a95-6295f1ead642",
-      "name": "Polish Hussars",
-      "prefix": "PLHR",
-      "level": 85,
-      "xpPercent": 14,
-      "territories": 52,
-      "wars": 41933,
-      "raids": 3603,
-      "season": 33,
-      "rating": 5801463,
-      "isCurrentSeason": true,
-      "rank": 2
-    },
-    {
-      "uuid": "00ccf9d3-6670-4cd7-a447-f7fec684129d",
-      "name": "Avicia",
-      "prefix": "AVO",
-      "level": 143,
-      "xpPercent": 30,
-      "territories": 32,
-      "wars": 249739,
-      "raids": 39916,
-      "season": 33,
-      "rating": 5518291,
-      "isCurrentSeason": true,
-      "rank": 3
-    },
-    {
-      "uuid": "02d32ee5-0ee7-465b-96eb-ccf68176e5dc",
-      "name": "Paladins United",
-      "prefix": "PUN",
-      "level": 135,
-      "xpPercent": 43,
-      "territories": 29,
-      "wars": 37874,
-      "raids": 33839,
-      "season": 33,
-      "rating": 5355200,
-      "isCurrentSeason": true,
-      "rank": 4
-    },
-    {
-      "uuid": "cef53bae-dc42-46aa-8ccf-1b10d282b420",
-      "name": "Titans Valor",
-      "prefix": "ANO",
-      "level": 129,
-      "xpPercent": 34,
-      "territories": 31,
-      "wars": 123615,
-      "raids": 25748,
-      "season": 33,
-      "rating": 4726758,
-      "isCurrentSeason": true,
-      "rank": 5
-    },
-    {
-      "uuid": "0dd24dcc-370c-4e27-a1b4-2dfa92e76667",
-      "name": "Aequitas",
-      "prefix": "Aeq",
-      "level": 192,
-      "xpPercent": 60,
-      "territories": 0,
-      "wars": 187282,
-      "raids": 98884,
-      "season": 33,
-      "rating": 3879289,
-      "isCurrentSeason": true,
-      "rank": 6
-    },
-    {
-      "uuid": "936a9322-9b4d-4f6e-a145-173cafb57ca4",
-      "name": "Hesperides",
-      "prefix": "HSP",
-      "level": 121,
-      "xpPercent": 18,
-      "territories": 0,
-      "wars": 751,
-      "raids": 40613,
-      "season": 33,
-      "rating": 2387472,
-      "isCurrentSeason": true,
-      "rank": 7
-    },
-    {
-      "uuid": "22bbeb0e-6043-407f-9385-0203c1e0bfad",
-      "name": "Nerfuria",
-      "prefix": "Nia",
-      "level": 121,
-      "xpPercent": 43,
-      "territories": 0,
-      "wars": 74486,
-      "raids": 17675,
-      "season": 33,
-      "rating": 1744681,
-      "isCurrentSeason": true,
-      "rank": 8
-    },
-    {
-      "uuid": "be22b0e1-2e84-4df5-a610-c4de096bee41",
-      "name": "Cirrus",
-      "prefix": "Crrs",
-      "level": 104,
-      "xpPercent": 33,
-      "territories": 0,
-      "wars": 15270,
-      "raids": 9472,
-      "season": 33,
-      "rating": 884537,
-      "isCurrentSeason": true,
-      "rank": 9
-    },
     {
       "uuid": "2a9fc9e1-d8d6-4f6d-9a0e-7c96c628c9e6",
       "name": "Anime Lovers",
@@ -136,11 +10,11 @@
       "xpPercent": 47,
       "territories": 0,
       "wars": 5324,
-      "raids": 34641,
+      "raids": 34642,
       "season": 33,
       "rating": 758415,
       "isCurrentSeason": true,
-      "rank": 10
+      "rank": 1
     },
     {
       "uuid": "2f5671c7-0fc8-4503-87fd-651d25db996a",
@@ -150,25 +24,11 @@
       "xpPercent": 4,
       "territories": 5,
       "wars": 170871,
-      "raids": 23884,
+      "raids": 23887,
       "season": 33,
-      "rating": 478088,
+      "rating": 478715,
       "isCurrentSeason": true,
-      "rank": 11
-    },
-    {
-      "uuid": "266c9cf8-df07-41b0-b927-ce3402b88abe",
-      "name": "KongoBoys",
-      "prefix": "DUDE",
-      "level": 109,
-      "xpPercent": 75,
-      "territories": 0,
-      "wars": 101840,
-      "raids": 7823,
-      "season": 33,
-      "rating": 436711,
-      "isCurrentSeason": true,
-      "rank": 12
+      "rank": 2
     },
     {
       "uuid": "4f434df0-87b0-4a31-8bd4-83a6b5cd02f7",
@@ -182,36 +42,57 @@
       "season": 33,
       "rating": 98613,
       "isCurrentSeason": true,
-      "rank": 13
-    },
-    {
-      "uuid": "6175ef18-2a03-43e3-92a4-e246c1b73c1f",
-      "name": "The Broken Gasmask",
-      "prefix": "TBGM",
-      "level": 124,
-      "xpPercent": 42,
-      "territories": 0,
-      "wars": 44800,
-      "raids": 27042,
-      "season": 33,
-      "rating": 94370,
-      "isCurrentSeason": true,
-      "rank": 14
-    },
-    {
-      "uuid": "66c7dca3-5957-4ebb-a470-6beac8889a68",
-      "name": "Adventure of the bear",
-      "prefix": "Bav",
-      "level": 75,
-      "xpPercent": 60,
-      "territories": 0,
-      "wars": 6386,
-      "raids": 462,
-      "season": 32,
-      "rating": 1302,
-      "isCurrentSeason": false,
-      "rank": 15
+      "rank": 3
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "name": "SEQ",
+      "error": "This operation was aborted"
+    },
+    {
+      "name": "Aeq",
+      "error": "This operation was aborted"
+    },
+    {
+      "name": "AVO",
+      "error": "This operation was aborted"
+    },
+    {
+      "name": "ANO",
+      "error": "This operation was aborted"
+    },
+    {
+      "name": "Nia",
+      "error": "This operation was aborted"
+    },
+    {
+      "name": "PUN",
+      "error": "This operation was aborted"
+    },
+    {
+      "name": "DUDE",
+      "error": "This operation was aborted"
+    },
+    {
+      "name": "Crrs",
+      "error": "This operation was aborted"
+    },
+    {
+      "name": "Bav",
+      "error": "This operation was aborted"
+    },
+    {
+      "name": "PLHR",
+      "error": "This operation was aborted"
+    },
+    {
+      "name": "Hesperides",
+      "error": "This operation was aborted"
+    },
+    {
+      "name": "The Broken Gasmask",
+      "error": "This operation was aborted"
+    }
+  ]
 }
