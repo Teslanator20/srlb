@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T16:30:47.841Z",
+  "updated": "2026-12-01T16:35:27.269Z",
   "season": 33,
   "guilds": [
     {
@@ -9,10 +9,10 @@
       "level": 270,
       "xpPercent": 73,
       "territories": 62,
-      "wars": 187103,
+      "wars": 187106,
       "raids": 183825,
       "season": 33,
-      "rating": 8254819,
+      "rating": 8255411,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -26,7 +26,7 @@
       "wars": 41932,
       "raids": 3603,
       "season": 33,
-      "rating": 5797937,
+      "rating": 5798461,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -40,7 +40,7 @@
       "wars": 249739,
       "raids": 39916,
       "season": 33,
-      "rating": 5516053,
+      "rating": 5516501,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -54,7 +54,7 @@
       "wars": 37874,
       "raids": 33839,
       "season": 33,
-      "rating": 5353034,
+      "rating": 5353467,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -68,7 +68,7 @@
       "wars": 123615,
       "raids": 25748,
       "season": 33,
-      "rating": 4724544,
+      "rating": 4724987,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -87,6 +87,20 @@
       "rank": 6
     },
     {
+      "uuid": "936a9322-9b4d-4f6e-a145-173cafb57ca4",
+      "name": "Hesperides",
+      "prefix": "HSP",
+      "level": 121,
+      "xpPercent": 17,
+      "territories": 0,
+      "wars": 751,
+      "raids": 40612,
+      "season": 33,
+      "rating": 2386812,
+      "isCurrentSeason": true,
+      "rank": 7
+    },
+    {
       "uuid": "22bbeb0e-6043-407f-9385-0203c1e0bfad",
       "name": "Nerfuria",
       "prefix": "Nia",
@@ -98,7 +112,7 @@
       "season": 33,
       "rating": 1744681,
       "isCurrentSeason": true,
-      "rank": 7
+      "rank": 8
     },
     {
       "uuid": "be22b0e1-2e84-4df5-a610-c4de096bee41",
@@ -112,7 +126,7 @@
       "season": 33,
       "rating": 884537,
       "isCurrentSeason": true,
-      "rank": 8
+      "rank": 9
     },
     {
       "uuid": "2a9fc9e1-d8d6-4f6d-9a0e-7c96c628c9e6",
@@ -122,11 +136,11 @@
       "xpPercent": 47,
       "territories": 0,
       "wars": 5324,
-      "raids": 34639,
+      "raids": 34640,
       "season": 33,
       "rating": 757975,
       "isCurrentSeason": true,
-      "rank": 9
+      "rank": 10
     },
     {
       "uuid": "2f5671c7-0fc8-4503-87fd-651d25db996a",
@@ -136,11 +150,11 @@
       "xpPercent": 3,
       "territories": 5,
       "wars": 170871,
-      "raids": 23881,
+      "raids": 23882,
       "season": 33,
-      "rating": 476198,
+      "rating": 476429,
       "isCurrentSeason": true,
-      "rank": 10
+      "rank": 11
     },
     {
       "uuid": "266c9cf8-df07-41b0-b927-ce3402b88abe",
@@ -154,7 +168,7 @@
       "season": 33,
       "rating": 436711,
       "isCurrentSeason": true,
-      "rank": 11
+      "rank": 12
     },
     {
       "uuid": "4f434df0-87b0-4a31-8bd4-83a6b5cd02f7",
@@ -168,7 +182,7 @@
       "season": 33,
       "rating": 98613,
       "isCurrentSeason": true,
-      "rank": 12
+      "rank": 13
     },
     {
       "uuid": "6175ef18-2a03-43e3-92a4-e246c1b73c1f",
@@ -182,7 +196,7 @@
       "season": 33,
       "rating": 94370,
       "isCurrentSeason": true,
-      "rank": 13
+      "rank": 14
     },
     {
       "uuid": "66c7dca3-5957-4ebb-a470-6beac8889a68",
@@ -196,13 +210,8 @@
       "season": 32,
       "rating": 1302,
       "isCurrentSeason": false,
-      "rank": 14
+      "rank": 15
     }
   ],
-  "errors": [
-    {
-      "name": "Hesperides",
-      "error": "HTTP 500"
-    }
-  ]
+  "errors": []
 }
