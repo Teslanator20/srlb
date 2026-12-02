@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T14:25:28.324Z",
+  "updated": "2026-12-02T14:30:57.093Z",
   "season": 33,
   "guilds": [
     {
@@ -12,7 +12,7 @@
       "wars": 187158,
       "raids": 183951,
       "season": 33,
-      "rating": 8471864,
+      "rating": 8472730,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -23,10 +23,10 @@
       "level": 85,
       "xpPercent": 14,
       "territories": 50,
-      "wars": 41994,
+      "wars": 41995,
       "raids": 3603,
       "season": 33,
-      "rating": 5977577,
+      "rating": 5978111,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -36,11 +36,11 @@
       "prefix": "AVO",
       "level": 143,
       "xpPercent": 35,
-      "territories": 9,
-      "wars": 249773,
+      "territories": 23,
+      "wars": 249785,
       "raids": 40081,
       "season": 33,
-      "rating": 5686348,
+      "rating": 5688883,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -54,23 +54,9 @@
       "wars": 37874,
       "raids": 33902,
       "season": 33,
-      "rating": 5512099,
+      "rating": 5512533,
       "isCurrentSeason": true,
       "rank": 4
-    },
-    {
-      "uuid": "cef53bae-dc42-46aa-8ccf-1b10d282b420",
-      "name": "Titans Valor",
-      "prefix": "ANO",
-      "level": 129,
-      "xpPercent": 34,
-      "territories": 31,
-      "wars": 123625,
-      "raids": 25756,
-      "season": 33,
-      "rating": 4873499,
-      "isCurrentSeason": true,
-      "rank": 5
     },
     {
       "uuid": "0dd24dcc-370c-4e27-a1b4-2dfa92e76667",
@@ -84,7 +70,7 @@
       "season": 33,
       "rating": 3884629,
       "isCurrentSeason": true,
-      "rank": 6
+      "rank": 5
     },
     {
       "uuid": "936a9322-9b4d-4f6e-a145-173cafb57ca4",
@@ -98,7 +84,7 @@
       "season": 33,
       "rating": 2419662,
       "isCurrentSeason": true,
-      "rank": 7
+      "rank": 6
     },
     {
       "uuid": "22bbeb0e-6043-407f-9385-0203c1e0bfad",
@@ -110,9 +96,9 @@
       "wars": 74486,
       "raids": 17718,
       "season": 33,
-      "rating": 1755631,
+      "rating": 1756071,
       "isCurrentSeason": true,
-      "rank": 8
+      "rank": 7
     },
     {
       "uuid": "be22b0e1-2e84-4df5-a610-c4de096bee41",
@@ -126,7 +112,7 @@
       "season": 33,
       "rating": 886517,
       "isCurrentSeason": true,
-      "rank": 9
+      "rank": 8
     },
     {
       "uuid": "2a9fc9e1-d8d6-4f6d-9a0e-7c96c628c9e6",
@@ -140,7 +126,7 @@
       "season": 33,
       "rating": 772165,
       "isCurrentSeason": true,
-      "rank": 10
+      "rank": 9
     },
     {
       "uuid": "2f5671c7-0fc8-4503-87fd-651d25db996a",
@@ -148,13 +134,13 @@
       "prefix": "TAq",
       "level": 144,
       "xpPercent": 5,
-      "territories": 2,
+      "territories": 1,
       "wars": 170878,
       "raids": 23926,
       "season": 33,
-      "rating": 492846,
+      "rating": 492954,
       "isCurrentSeason": true,
-      "rank": 11
+      "rank": 10
     },
     {
       "uuid": "266c9cf8-df07-41b0-b927-ce3402b88abe",
@@ -168,7 +154,7 @@
       "season": 33,
       "rating": 443245,
       "isCurrentSeason": true,
-      "rank": 12
+      "rank": 11
     },
     {
       "uuid": "4f434df0-87b0-4a31-8bd4-83a6b5cd02f7",
@@ -182,7 +168,7 @@
       "season": 33,
       "rating": 102623,
       "isCurrentSeason": true,
-      "rank": 13
+      "rank": 12
     },
     {
       "uuid": "6175ef18-2a03-43e3-92a4-e246c1b73c1f",
@@ -196,7 +182,7 @@
       "season": 33,
       "rating": 95830,
       "isCurrentSeason": true,
-      "rank": 14
+      "rank": 13
     },
     {
       "uuid": "66c7dca3-5957-4ebb-a470-6beac8889a68",
@@ -210,8 +196,13 @@
       "season": 32,
       "rating": 1302,
       "isCurrentSeason": false,
-      "rank": 15
+      "rank": 14
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "name": "ANO",
+      "error": "fetch failed"
+    }
+  ]
 }
