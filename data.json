@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T23:50:41.299Z",
+  "updated": "2026-12-02T23:55:28.603Z",
   "season": 33,
   "guilds": [
     {
@@ -7,12 +7,12 @@
       "name": "Sequoia",
       "prefix": "SEQ",
       "level": 270,
-      "xpPercent": 80,
+      "xpPercent": 81,
       "territories": 59,
       "wars": 187180,
-      "raids": 183988,
+      "raids": 183991,
       "season": 33,
-      "rating": 8564295,
+      "rating": 8565901,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,11 +22,11 @@
       "prefix": "PLHR",
       "level": 85,
       "xpPercent": 14,
-      "territories": 55,
+      "territories": 51,
       "wars": 42059,
       "raids": 3604,
       "season": 33,
-      "rating": 6064181,
+      "rating": 6064732,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -40,7 +40,7 @@
       "wars": 249786,
       "raids": 40081,
       "season": 33,
-      "rating": 5752147,
+      "rating": 5752595,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -52,9 +52,9 @@
       "xpPercent": 51,
       "territories": 29,
       "wars": 37917,
-      "raids": 33948,
+      "raids": 33949,
       "season": 33,
-      "rating": 5555221,
+      "rating": 5555704,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -68,7 +68,7 @@
       "wars": 123625,
       "raids": 25761,
       "season": 33,
-      "rating": 4937985,
+      "rating": 4938428,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -94,9 +94,9 @@
       "xpPercent": 29,
       "territories": 0,
       "wars": 754,
-      "raids": 40754,
+      "raids": 40756,
       "season": 33,
-      "rating": 2433932,
+      "rating": 2434702,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -122,7 +122,7 @@
       "xpPercent": 35,
       "territories": 0,
       "wars": 15270,
-      "raids": 9492,
+      "raids": 9493,
       "season": 33,
       "rating": 889117,
       "isCurrentSeason": true,
@@ -152,7 +152,7 @@
       "wars": 170886,
       "raids": 23956,
       "season": 33,
-      "rating": 511416,
+      "rating": 511488,
       "isCurrentSeason": true,
       "rank": 11
     },
