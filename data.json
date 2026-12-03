@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T09:15:33.699Z",
+  "updated": "2026-12-03T09:20:53.444Z",
   "season": 33,
   "guilds": [
     {
@@ -12,7 +12,7 @@
       "wars": 187181,
       "raids": 184002,
       "season": 33,
-      "rating": 8648398,
+      "rating": 8648975,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -26,7 +26,7 @@
       "wars": 42076,
       "raids": 3604,
       "season": 33,
-      "rating": 6137963,
+      "rating": 6138468,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -40,7 +40,7 @@
       "wars": 249787,
       "raids": 40139,
       "season": 33,
-      "rating": 5824274,
+      "rating": 5825057,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -54,7 +54,7 @@
       "wars": 37918,
       "raids": 33994,
       "season": 33,
-      "rating": 5629170,
+      "rating": 5629603,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -68,7 +68,7 @@
       "wars": 123625,
       "raids": 25795,
       "season": 33,
-      "rating": 5006121,
+      "rating": 5006564,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -115,20 +115,6 @@
       "rank": 8
     },
     {
-      "uuid": "be22b0e1-2e84-4df5-a610-c4de096bee41",
-      "name": "Cirrus",
-      "prefix": "Crrs",
-      "level": 104,
-      "xpPercent": 35,
-      "territories": 0,
-      "wars": 15270,
-      "raids": 9494,
-      "season": 33,
-      "rating": 889497,
-      "isCurrentSeason": true,
-      "rank": 9
-    },
-    {
       "uuid": "2a9fc9e1-d8d6-4f6d-9a0e-7c96c628c9e6",
       "name": "Anime Lovers",
       "prefix": "Zamn",
@@ -140,7 +126,7 @@
       "season": 33,
       "rating": 787455,
       "isCurrentSeason": true,
-      "rank": 10
+      "rank": 9
     },
     {
       "uuid": "2f5671c7-0fc8-4503-87fd-651d25db996a",
@@ -154,7 +140,7 @@
       "season": 33,
       "rating": 514040,
       "isCurrentSeason": true,
-      "rank": 11
+      "rank": 10
     },
     {
       "uuid": "266c9cf8-df07-41b0-b927-ce3402b88abe",
@@ -168,7 +154,7 @@
       "season": 33,
       "rating": 443245,
       "isCurrentSeason": true,
-      "rank": 12
+      "rank": 11
     },
     {
       "uuid": "4f434df0-87b0-4a31-8bd4-83a6b5cd02f7",
@@ -182,7 +168,7 @@
       "season": 33,
       "rating": 102623,
       "isCurrentSeason": true,
-      "rank": 13
+      "rank": 12
     },
     {
       "uuid": "6175ef18-2a03-43e3-92a4-e246c1b73c1f",
@@ -196,7 +182,7 @@
       "season": 33,
       "rating": 96810,
       "isCurrentSeason": true,
-      "rank": 14
+      "rank": 13
     },
     {
       "uuid": "66c7dca3-5957-4ebb-a470-6beac8889a68",
@@ -210,8 +196,13 @@
       "season": 32,
       "rating": 1302,
       "isCurrentSeason": false,
-      "rank": 15
+      "rank": 14
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "name": "Crrs",
+      "error": "This operation was aborted"
+    }
+  ]
 }
