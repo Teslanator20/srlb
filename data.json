@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T02:40:38.377Z",
+  "updated": "2026-12-05T02:45:34.686Z",
   "season": 33,
   "guilds": [
     {
@@ -10,9 +10,9 @@
       "xpPercent": 90,
       "territories": 59,
       "wars": 187231,
-      "raids": 184187,
+      "raids": 184189,
       "season": 33,
-      "rating": 9049976,
+      "rating": 9051172,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,11 +22,11 @@
       "prefix": "PLHR",
       "level": 85,
       "xpPercent": 14,
-      "territories": 56,
+      "territories": 59,
       "wars": 42439,
       "raids": 3604,
       "season": 33,
-      "rating": 6526105,
+      "rating": 6527458,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -36,11 +36,11 @@
       "prefix": "AVO",
       "level": 143,
       "xpPercent": 46,
-      "territories": 30,
-      "wars": 249821,
+      "territories": 31,
+      "wars": 249823,
       "raids": 40332,
       "season": 33,
-      "rating": 6136311,
+      "rating": 6136874,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -54,7 +54,7 @@
       "wars": 38057,
       "raids": 34142,
       "season": 33,
-      "rating": 5879238,
+      "rating": 5879996,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -68,7 +68,7 @@
       "wars": 123653,
       "raids": 25828,
       "season": 33,
-      "rating": 5291949,
+      "rating": 5292724,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -92,11 +92,11 @@
       "prefix": "HSP",
       "level": 121,
       "xpPercent": 54,
-      "territories": 0,
-      "wars": 754,
-      "raids": 41046,
+      "territories": 1,
+      "wars": 755,
+      "raids": 41048,
       "season": 33,
-      "rating": 2535972,
+      "rating": 2536482,
       "isCurrentSeason": true,
       "rank": 7
     },
