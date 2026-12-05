@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T22:00:51.743Z",
+  "updated": "2026-12-05T22:05:31.232Z",
   "season": 33,
   "guilds": [
     {
@@ -8,11 +8,11 @@
       "prefix": "SEQ",
       "level": 270,
       "xpPercent": 97,
-      "territories": 64,
+      "territories": 65,
       "wars": 187332,
-      "raids": 184340,
+      "raids": 184343,
       "season": 33,
-      "rating": 9359383,
+      "rating": 9360813,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,11 +22,11 @@
       "prefix": "PLHR",
       "level": 85,
       "xpPercent": 14,
-      "territories": 45,
+      "territories": 49,
       "wars": 42653,
       "raids": 3604,
       "season": 33,
-      "rating": 6825075,
+      "rating": 6826737,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -40,7 +40,7 @@
       "wars": 249854,
       "raids": 40407,
       "season": 33,
-      "rating": 6356902,
+      "rating": 6357648,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -54,7 +54,7 @@
       "wars": 38059,
       "raids": 34155,
       "season": 33,
-      "rating": 6082719,
+      "rating": 6083441,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -68,7 +68,7 @@
       "wars": 123669,
       "raids": 25843,
       "season": 33,
-      "rating": 5502131,
+      "rating": 5502909,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -94,7 +94,7 @@
       "xpPercent": 61,
       "territories": 0,
       "wars": 756,
-      "raids": 41122,
+      "raids": 41123,
       "season": 33,
       "rating": 2567681,
       "isCurrentSeason": true,
@@ -136,9 +136,9 @@
       "xpPercent": 61,
       "territories": 0,
       "wars": 5324,
-      "raids": 34938,
+      "raids": 34941,
       "season": 33,
-      "rating": 816575,
+      "rating": 816795,
       "isCurrentSeason": true,
       "rank": 10
     },
@@ -150,7 +150,7 @@
       "xpPercent": 13,
       "territories": 0,
       "wars": 170907,
-      "raids": 24092,
+      "raids": 24093,
       "season": 33,
       "rating": 574785,
       "isCurrentSeason": true,
