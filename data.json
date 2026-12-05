@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T19:20:32.496Z",
+  "updated": "2026-12-05T19:25:24.494Z",
   "season": 33,
   "guilds": [
     {
@@ -8,11 +8,11 @@
       "prefix": "SEQ",
       "level": 270,
       "xpPercent": 93,
-      "territories": 60,
+      "territories": 64,
       "wars": 187323,
-      "raids": 184277,
+      "raids": 184280,
       "season": 33,
-      "rating": 9301858,
+      "rating": 9304198,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -26,7 +26,7 @@
       "wars": 42614,
       "raids": 3604,
       "season": 33,
-      "rating": 6779837,
+      "rating": 6780847,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -40,7 +40,7 @@
       "wars": 249854,
       "raids": 40407,
       "season": 33,
-      "rating": 6327249,
+      "rating": 6327995,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -54,7 +54,7 @@
       "wars": 38059,
       "raids": 34155,
       "season": 33,
-      "rating": 6053658,
+      "rating": 6054561,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -68,7 +68,7 @@
       "wars": 123664,
       "raids": 25839,
       "season": 33,
-      "rating": 5469592,
+      "rating": 5470330,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -91,12 +91,12 @@
       "name": "Hesperides",
       "prefix": "HSP",
       "level": 121,
-      "xpPercent": 58,
+      "xpPercent": 59,
       "territories": 0,
       "wars": 756,
-      "raids": 41097,
+      "raids": 41099,
       "season": 33,
-      "rating": 2556861,
+      "rating": 2557241,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -108,9 +108,9 @@
       "xpPercent": 56,
       "territories": 0,
       "wars": 74608,
-      "raids": 17872,
+      "raids": 17873,
       "season": 33,
-      "rating": 1834315,
+      "rating": 1834755,
       "isCurrentSeason": true,
       "rank": 8
     },
@@ -136,9 +136,9 @@
       "xpPercent": 60,
       "territories": 0,
       "wars": 5324,
-      "raids": 34911,
+      "raids": 34912,
       "season": 33,
-      "rating": 810195,
+      "rating": 810415,
       "isCurrentSeason": true,
       "rank": 10
     },
