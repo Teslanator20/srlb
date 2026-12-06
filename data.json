@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T10:05:31.105Z",
+  "updated": "2026-12-06T10:10:34.449Z",
   "season": 33,
   "guilds": [
     {
@@ -7,12 +7,12 @@
       "name": "Sequoia",
       "prefix": "SEQ",
       "level": 271,
-      "xpPercent": 0,
-      "territories": 76,
+      "xpPercent": 1,
+      "territories": 74,
       "wars": 187378,
       "raids": 184436,
       "season": 33,
-      "rating": 9561226,
+      "rating": 9562322,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,11 +22,11 @@
       "prefix": "PLHR",
       "level": 85,
       "xpPercent": 14,
-      "territories": 47,
+      "territories": 46,
       "wars": 42820,
       "raids": 3604,
       "season": 33,
-      "rating": 7018224,
+      "rating": 7019090,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -40,7 +40,7 @@
       "wars": 249856,
       "raids": 40490,
       "season": 33,
-      "rating": 6502163,
+      "rating": 6502909,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -54,7 +54,7 @@
       "wars": 38059,
       "raids": 34172,
       "season": 33,
-      "rating": 6218282,
+      "rating": 6219114,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -68,7 +68,7 @@
       "wars": 123670,
       "raids": 25843,
       "season": 33,
-      "rating": 5635990,
+      "rating": 5636728,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -110,7 +110,7 @@
       "wars": 74608,
       "raids": 17906,
       "season": 33,
-      "rating": 1847985,
+      "rating": 1848425,
       "isCurrentSeason": true,
       "rank": 8
     },
@@ -124,7 +124,7 @@
       "wars": 15351,
       "raids": 9532,
       "season": 33,
-      "rating": 1019077,
+      "rating": 1019671,
       "isCurrentSeason": true,
       "rank": 9
     },
@@ -147,12 +147,12 @@
       "name": "The Aquarium",
       "prefix": "TAq",
       "level": 144,
-      "xpPercent": 17,
+      "xpPercent": 18,
       "territories": 0,
       "wars": 170907,
       "raids": 24134,
       "season": 33,
-      "rating": 589205,
+      "rating": 589535,
       "isCurrentSeason": true,
       "rank": 11
     },
