@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T17:15:36.451Z",
+  "updated": "2026-12-06T17:20:37.326Z",
   "season": 33,
   "guilds": [
     {
@@ -8,11 +8,11 @@
       "prefix": "SEQ",
       "level": 271,
       "xpPercent": 3,
-      "territories": 59,
-      "wars": 187425,
+      "territories": 62,
+      "wars": 187426,
       "raids": 184469,
       "season": 33,
-      "rating": 9682251,
+      "rating": 9684416,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,11 +22,11 @@
       "prefix": "PLHR",
       "level": 85,
       "xpPercent": 15,
-      "territories": 45,
+      "territories": 44,
       "wars": 42926,
       "raids": 3605,
       "season": 33,
-      "rating": 7139863,
+      "rating": 7141568,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -35,12 +35,12 @@
       "name": "Avicia",
       "prefix": "AVO",
       "level": 143,
-      "xpPercent": 54,
+      "xpPercent": 55,
       "territories": 32,
-      "wars": 249867,
+      "wars": 249868,
       "raids": 40564,
       "season": 33,
-      "rating": 6603848,
+      "rating": 6604967,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -54,7 +54,7 @@
       "wars": 38059,
       "raids": 34189,
       "season": 33,
-      "rating": 6301507,
+      "rating": 6303030,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -68,7 +68,7 @@
       "wars": 123675,
       "raids": 25843,
       "season": 33,
-      "rating": 5716451,
+      "rating": 5717558,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -120,11 +120,11 @@
       "prefix": "Crrs",
       "level": 104,
       "xpPercent": 38,
-      "territories": 5,
-      "wars": 15373,
+      "territories": 6,
+      "wars": 15375,
       "raids": 9542,
       "season": 33,
-      "rating": 1054971,
+      "rating": 1055863,
       "isCurrentSeason": true,
       "rank": 9
     },
@@ -138,7 +138,7 @@
       "wars": 5324,
       "raids": 34981,
       "season": 33,
-      "rating": 825485,
+      "rating": 825595,
       "isCurrentSeason": true,
       "rank": 10
     },
