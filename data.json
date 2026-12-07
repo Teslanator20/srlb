@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T16:50:34.479Z",
+  "updated": "2026-12-07T16:55:28.276Z",
   "season": 33,
   "guilds": [
     {
@@ -7,12 +7,12 @@
       "name": "Sequoia",
       "prefix": "SEQ",
       "level": 271,
-      "xpPercent": 7,
+      "xpPercent": 8,
       "territories": 59,
       "wars": 187507,
-      "raids": 184529,
+      "raids": 184533,
       "season": 33,
-      "rating": 10057220,
+      "rating": 10059073,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -26,7 +26,7 @@
       "wars": 43143,
       "raids": 3615,
       "season": 33,
-      "rating": 7505078,
+      "rating": 7506341,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -40,7 +40,7 @@
       "wars": 249883,
       "raids": 40696,
       "season": 33,
-      "rating": 6889874,
+      "rating": 6890840,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -52,9 +52,9 @@
       "xpPercent": 74,
       "territories": 29,
       "wars": 38059,
-      "raids": 34257,
+      "raids": 34258,
       "season": 33,
-      "rating": 6576825,
+      "rating": 6577908,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -68,7 +68,7 @@
       "wars": 123681,
       "raids": 25843,
       "season": 33,
-      "rating": 5978986,
+      "rating": 5979724,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -80,7 +80,7 @@
       "xpPercent": 74,
       "territories": 0,
       "wars": 187288,
-      "raids": 99178,
+      "raids": 99179,
       "season": 33,
       "rating": 3935512,
       "isCurrentSeason": true,
@@ -108,7 +108,7 @@
       "xpPercent": 64,
       "territories": 0,
       "wars": 74608,
-      "raids": 17992,
+      "raids": 17994,
       "season": 33,
       "rating": 1866485,
       "isCurrentSeason": true,
@@ -121,10 +121,10 @@
       "level": 104,
       "xpPercent": 38,
       "territories": 2,
-      "wars": 15377,
+      "wars": 15378,
       "raids": 9560,
       "season": 33,
-      "rating": 1061364,
+      "rating": 1061664,
       "isCurrentSeason": true,
       "rank": 9
     },
