@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T21:35:28.985Z",
+  "updated": "2026-12-07T21:40:34.134Z",
   "season": 33,
   "guilds": [
     {
@@ -12,7 +12,7 @@
       "wars": 187514,
       "raids": 184558,
       "season": 33,
-      "rating": 10133433,
+      "rating": 10134835,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,11 +22,11 @@
       "prefix": "PLHR",
       "level": 85,
       "xpPercent": 15,
-      "territories": 59,
-      "wars": 43193,
+      "territories": 58,
+      "wars": 43196,
       "raids": 3615,
       "season": 33,
-      "rating": 7580733,
+      "rating": 7581695,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -36,11 +36,11 @@
       "prefix": "AVO",
       "level": 143,
       "xpPercent": 62,
-      "territories": 23,
-      "wars": 249901,
+      "territories": 21,
+      "wars": 249903,
       "raids": 40734,
       "season": 33,
-      "rating": 6953029,
+      "rating": 6955084,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -54,7 +54,7 @@
       "wars": 38059,
       "raids": 34290,
       "season": 33,
-      "rating": 6638188,
+      "rating": 6638910,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -68,7 +68,7 @@
       "wars": 123686,
       "raids": 25847,
       "season": 33,
-      "rating": 6033094,
+      "rating": 6033832,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -115,6 +115,20 @@
       "rank": 8
     },
     {
+      "uuid": "be22b0e1-2e84-4df5-a610-c4de096bee41",
+      "name": "Cirrus",
+      "prefix": "Crrs",
+      "level": 104,
+      "xpPercent": 39,
+      "territories": 0,
+      "wars": 15378,
+      "raids": 9571,
+      "season": 33,
+      "rating": 1063794,
+      "isCurrentSeason": true,
+      "rank": 9
+    },
+    {
       "uuid": "2a9fc9e1-d8d6-4f6d-9a0e-7c96c628c9e6",
       "name": "Anime Lovers",
       "prefix": "Zamn",
@@ -126,7 +140,7 @@
       "season": 33,
       "rating": 830255,
       "isCurrentSeason": true,
-      "rank": 9
+      "rank": 10
     },
     {
       "uuid": "2f5671c7-0fc8-4503-87fd-651d25db996a",
@@ -140,7 +154,7 @@
       "season": 33,
       "rating": 604765,
       "isCurrentSeason": true,
-      "rank": 10
+      "rank": 11
     },
     {
       "uuid": "266c9cf8-df07-41b0-b927-ce3402b88abe",
@@ -154,7 +168,7 @@
       "season": 33,
       "rating": 443565,
       "isCurrentSeason": true,
-      "rank": 11
+      "rank": 12
     },
     {
       "uuid": "4f434df0-87b0-4a31-8bd4-83a6b5cd02f7",
@@ -168,7 +182,7 @@
       "season": 33,
       "rating": 108383,
       "isCurrentSeason": true,
-      "rank": 12
+      "rank": 13
     },
     {
       "uuid": "6175ef18-2a03-43e3-92a4-e246c1b73c1f",
@@ -182,7 +196,7 @@
       "season": 33,
       "rating": 99450,
       "isCurrentSeason": true,
-      "rank": 13
+      "rank": 14
     },
     {
       "uuid": "66c7dca3-5957-4ebb-a470-6beac8889a68",
@@ -196,13 +210,8 @@
       "season": 32,
       "rating": 1302,
       "isCurrentSeason": false,
-      "rank": 14
+      "rank": 15
     }
   ],
-  "errors": [
-    {
-      "name": "Crrs",
-      "error": "HTTP 500"
-    }
-  ]
+  "errors": []
 }
