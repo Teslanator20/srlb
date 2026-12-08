@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T19:25:35.153Z",
+  "updated": "2026-12-08T19:30:44.309Z",
   "season": 33,
   "guilds": [
     {
@@ -7,12 +7,12 @@
       "name": "Sequoia",
       "prefix": "SEQ",
       "level": 271,
-      "xpPercent": 13,
+      "xpPercent": 14,
       "territories": 54,
-      "wars": 187705,
+      "wars": 187706,
       "raids": 184609,
       "season": 33,
-      "rating": 10500633,
+      "rating": 10502023,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,11 +22,11 @@
       "prefix": "PLHR",
       "level": 85,
       "xpPercent": 15,
-      "territories": 52,
+      "territories": 54,
       "wars": 43330,
       "raids": 3615,
       "season": 33,
-      "rating": 7893213,
+      "rating": 7894727,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -40,7 +40,7 @@
       "wars": 249975,
       "raids": 40830,
       "season": 33,
-      "rating": 7225362,
+      "rating": 7226481,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -54,7 +54,7 @@
       "wars": 38088,
       "raids": 34336,
       "season": 33,
-      "rating": 6884181,
+      "rating": 6885203,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -64,11 +64,11 @@
       "prefix": "ANO",
       "level": 129,
       "xpPercent": 43,
-      "territories": 40,
+      "territories": 39,
       "wars": 123800,
       "raids": 25849,
       "season": 33,
-      "rating": 6272251,
+      "rating": 6273298,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -106,11 +106,11 @@
       "prefix": "Nia",
       "level": 121,
       "xpPercent": 68,
-      "territories": 7,
-      "wars": 74713,
+      "territories": 5,
+      "wars": 74716,
       "raids": 18077,
       "season": 33,
-      "rating": 1925576,
+      "rating": 1926370,
       "isCurrentSeason": true,
       "rank": 8
     },
@@ -152,7 +152,7 @@
       "wars": 170907,
       "raids": 24252,
       "season": 33,
-      "rating": 616475,
+      "rating": 616605,
       "isCurrentSeason": true,
       "rank": 11
     },
