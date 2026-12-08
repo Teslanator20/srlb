@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T19:55:27.149Z",
+  "updated": "2026-12-08T20:00:56.566Z",
   "season": 33,
   "guilds": [
     {
@@ -8,11 +8,11 @@
       "prefix": "SEQ",
       "level": 271,
       "xpPercent": 14,
-      "territories": 57,
+      "territories": 59,
       "wars": 187712,
       "raids": 184612,
       "season": 33,
-      "rating": 10509776,
+      "rating": 10511883,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -23,10 +23,10 @@
       "level": 85,
       "xpPercent": 15,
       "territories": 56,
-      "wars": 43335,
+      "wars": 43342,
       "raids": 3615,
       "season": 33,
-      "rating": 7901404,
+      "rating": 7902811,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -40,7 +40,7 @@
       "wars": 249975,
       "raids": 40830,
       "season": 33,
-      "rating": 7231143,
+      "rating": 7231889,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -49,12 +49,12 @@
       "name": "Paladins United",
       "prefix": "PUN",
       "level": 135,
-      "xpPercent": 81,
+      "xpPercent": 82,
       "territories": 29,
       "wars": 38088,
       "raids": 34338,
       "season": 33,
-      "rating": 6889936,
+      "rating": 6891399,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -68,7 +68,7 @@
       "wars": 123801,
       "raids": 25849,
       "season": 33,
-      "rating": 6278721,
+      "rating": 6279912,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -96,7 +96,7 @@
       "wars": 758,
       "raids": 41476,
       "season": 33,
-      "rating": 2697702,
+      "rating": 2697922,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -106,11 +106,11 @@
       "prefix": "Nia",
       "level": 121,
       "xpPercent": 68,
-      "territories": 2,
+      "territories": 0,
       "wars": 74718,
       "raids": 18080,
       "season": 33,
-      "rating": 1929138,
+      "rating": 1929228,
       "isCurrentSeason": true,
       "rank": 8
     },
