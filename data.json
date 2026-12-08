@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:35:28.693Z",
+  "updated": "2026-12-08T17:40:34.754Z",
   "season": 33,
   "guilds": [
     {
@@ -8,11 +8,11 @@
       "prefix": "SEQ",
       "level": 271,
       "xpPercent": 13,
-      "territories": 55,
-      "wars": 187662,
+      "territories": 54,
+      "wars": 187663,
       "raids": 184607,
       "season": 33,
-      "rating": 10466982,
+      "rating": 10468106,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,11 +22,11 @@
       "prefix": "PLHR",
       "level": 85,
       "xpPercent": 15,
-      "territories": 57,
+      "territories": 61,
       "wars": 43304,
       "raids": 3615,
       "season": 33,
-      "rating": 7862197,
+      "rating": 7863963,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -40,7 +40,7 @@
       "wars": 249975,
       "raids": 40826,
       "season": 33,
-      "rating": 7203526,
+      "rating": 7204975,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -54,7 +54,7 @@
       "wars": 38088,
       "raids": 34330,
       "season": 33,
-      "rating": 6863186,
+      "rating": 6864018,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -68,7 +68,7 @@
       "wars": 123788,
       "raids": 25849,
       "season": 33,
-      "rating": 6249638,
+      "rating": 6250376,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -106,11 +106,11 @@
       "prefix": "Nia",
       "level": 121,
       "xpPercent": 68,
-      "territories": 4,
-      "wars": 74670,
+      "territories": 6,
+      "wars": 74673,
       "raids": 18073,
       "season": 33,
-      "rating": 1905379,
+      "rating": 1907219,
       "isCurrentSeason": true,
       "rank": 8
     },
@@ -152,7 +152,7 @@
       "wars": 170907,
       "raids": 24245,
       "season": 33,
-      "rating": 615085,
+      "rating": 615495,
       "isCurrentSeason": true,
       "rank": 11
     },
@@ -161,7 +161,7 @@
       "name": "KongoBoys",
       "prefix": "DUDE",
       "level": 109,
-      "xpPercent": 76,
+      "xpPercent": 77,
       "territories": 0,
       "wars": 101842,
       "raids": 7827,
