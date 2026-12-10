@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T21:30:44.476Z",
+  "updated": "2026-12-10T21:35:30.242Z",
   "season": 33,
   "guilds": [
     {
@@ -8,11 +8,11 @@
       "prefix": "SEQ",
       "level": 271,
       "xpPercent": 22,
-      "territories": 60,
+      "territories": 59,
       "wars": 187863,
       "raids": 184727,
       "season": 33,
-      "rating": 11287750,
+      "rating": 11288716,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,11 +22,11 @@
       "prefix": "PLHR",
       "level": 85,
       "xpPercent": 18,
-      "territories": 52,
+      "territories": 55,
       "wars": 43907,
       "raids": 3615,
       "season": 33,
-      "rating": 8681670,
+      "rating": 8683782,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -40,7 +40,7 @@
       "wars": 250014,
       "raids": 41074,
       "season": 33,
-      "rating": 7829250,
+      "rating": 7829996,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -49,12 +49,12 @@
       "name": "Paladins United",
       "prefix": "PUN",
       "level": 135,
-      "xpPercent": 91,
+      "xpPercent": 92,
       "territories": 29,
       "wars": 38183,
-      "raids": 34453,
+      "raids": 34454,
       "season": 33,
-      "rating": 7477947,
+      "rating": 7479440,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -68,7 +68,7 @@
       "wars": 123910,
       "raids": 25854,
       "season": 33,
-      "rating": 6846335,
+      "rating": 6847442,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -96,7 +96,7 @@
       "wars": 758,
       "raids": 41726,
       "season": 33,
-      "rating": 2782892,
+      "rating": 2783332,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -175,12 +175,12 @@
       "name": "TruthSworD",
       "prefix": "Tsd",
       "level": 103,
-      "xpPercent": 97,
+      "xpPercent": 98,
       "territories": 0,
       "wars": 37984,
-      "raids": 16624,
+      "raids": 16625,
       "season": 33,
-      "rating": 114953,
+      "rating": 115393,
       "isCurrentSeason": true,
       "rank": 13
     },
