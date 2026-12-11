@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T11:15:37.367Z",
+  "updated": "2026-12-11T11:20:38.884Z",
   "season": 33,
   "guilds": [
     {
@@ -12,7 +12,7 @@
       "wars": 187889,
       "raids": 184826,
       "season": 33,
-      "rating": 11521957,
+      "rating": 11523159,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -26,7 +26,7 @@
       "wars": 44034,
       "raids": 3615,
       "season": 33,
-      "rating": 8886984,
+      "rating": 8887826,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -40,7 +40,7 @@
       "wars": 250017,
       "raids": 41144,
       "season": 33,
-      "rating": 7991713,
+      "rating": 7992459,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -54,7 +54,7 @@
       "wars": 38278,
       "raids": 34488,
       "season": 33,
-      "rating": 7647977,
+      "rating": 7648875,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -68,7 +68,7 @@
       "wars": 123928,
       "raids": 25854,
       "season": 33,
-      "rating": 7001813,
+      "rating": 7002551,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -147,12 +147,12 @@
       "name": "The Aquarium",
       "prefix": "TAq",
       "level": 144,
-      "xpPercent": 36,
+      "xpPercent": 37,
       "territories": 0,
       "wars": 171030,
       "raids": 24447,
       "season": 33,
-      "rating": 750315,
+      "rating": 750585,
       "isCurrentSeason": true,
       "rank": 11
     },
