@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T19:55:30.475Z",
+  "updated": "2026-12-11T20:01:01.447Z",
   "season": 33,
   "guilds": [
     {
@@ -8,11 +8,11 @@
       "prefix": "SEQ",
       "level": 271,
       "xpPercent": 32,
-      "territories": 60,
-      "wars": 187919,
+      "territories": 59,
+      "wars": 187920,
       "raids": 184863,
       "season": 33,
-      "rating": 11666363,
+      "rating": 11668138,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,11 +22,11 @@
       "prefix": "PLHR",
       "level": 85,
       "xpPercent": 18,
-      "territories": 65,
-      "wars": 44168,
+      "territories": 66,
+      "wars": 44176,
       "raids": 3615,
       "season": 33,
-      "rating": 9027677,
+      "rating": 9029443,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -40,7 +40,7 @@
       "wars": 250018,
       "raids": 41189,
       "season": 33,
-      "rating": 8097358,
+      "rating": 8098206,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -68,7 +68,7 @@
       "wars": 123939,
       "raids": 25854,
       "season": 33,
-      "rating": 7100094,
+      "rating": 7101201,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -92,11 +92,11 @@
       "prefix": "HSP",
       "level": 122,
       "xpPercent": 20,
-      "territories": 1,
+      "territories": 0,
       "wars": 762,
       "raids": 41815,
       "season": 33,
-      "rating": 2814032,
+      "rating": 2814212,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -105,12 +105,12 @@
       "name": "Nerfuria",
       "prefix": "Nia",
       "level": 121,
-      "xpPercent": 79,
+      "xpPercent": 80,
       "territories": 0,
       "wars": 74913,
       "raids": 18297,
       "season": 33,
-      "rating": 2066670,
+      "rating": 2066890,
       "isCurrentSeason": true,
       "rank": 8
     },
