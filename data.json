@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T16:30:44.272Z",
+  "updated": "2026-12-12T16:35:32.491Z",
   "season": 33,
   "guilds": [
     {
@@ -8,11 +8,11 @@
       "prefix": "SEQ",
       "level": 271,
       "xpPercent": 37,
-      "territories": 66,
+      "territories": 68,
       "wars": 188433,
       "raids": 184919,
       "season": 33,
-      "rating": 12295306,
+      "rating": 12298550,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -23,10 +23,10 @@
       "level": 85,
       "xpPercent": 18,
       "territories": 45,
-      "wars": 44889,
+      "wars": 44902,
       "raids": 3615,
       "season": 33,
-      "rating": 9687412,
+      "rating": 9691496,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -36,11 +36,11 @@
       "prefix": "AVO",
       "level": 143,
       "xpPercent": 82,
-      "territories": 38,
-      "wars": 250047,
+      "territories": 40,
+      "wars": 250054,
       "raids": 41274,
       "season": 33,
-      "rating": 8472873,
+      "rating": 8475447,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -68,7 +68,7 @@
       "wars": 123962,
       "raids": 25859,
       "season": 33,
-      "rating": 7461747,
+      "rating": 7463223,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -80,7 +80,7 @@
       "xpPercent": 84,
       "territories": 0,
       "wars": 187312,
-      "raids": 99441,
+      "raids": 99442,
       "season": 33,
       "rating": 3985388,
       "isCurrentSeason": true,
@@ -91,12 +91,12 @@
       "name": "Hesperides",
       "prefix": "HSP",
       "level": 122,
-      "xpPercent": 24,
+      "xpPercent": 25,
       "territories": 0,
       "wars": 765,
-      "raids": 41862,
+      "raids": 41864,
       "season": 33,
-      "rating": 2834232,
+      "rating": 2834722,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -122,9 +122,9 @@
       "xpPercent": 46,
       "territories": 0,
       "wars": 15395,
-      "raids": 9675,
+      "raids": 9677,
       "season": 33,
-      "rating": 1113869,
+      "rating": 1114059,
       "isCurrentSeason": true,
       "rank": 9
     },
@@ -143,20 +143,6 @@
       "rank": 10
     },
     {
-      "uuid": "2f5671c7-0fc8-4503-87fd-651d25db996a",
-      "name": "The Aquarium",
-      "prefix": "TAq",
-      "level": 144,
-      "xpPercent": 40,
-      "territories": 0,
-      "wars": 171096,
-      "raids": 24500,
-      "season": 33,
-      "rating": 810570,
-      "isCurrentSeason": true,
-      "rank": 11
-    },
-    {
       "uuid": "266c9cf8-df07-41b0-b927-ce3402b88abe",
       "name": "KongoBoys",
       "prefix": "DUDE",
@@ -164,11 +150,11 @@
       "xpPercent": 78,
       "territories": 0,
       "wars": 101842,
-      "raids": 7854,
+      "raids": 7855,
       "season": 33,
-      "rating": 446905,
+      "rating": 446955,
       "isCurrentSeason": true,
-      "rank": 12
+      "rank": 11
     },
     {
       "uuid": "4f434df0-87b0-4a31-8bd4-83a6b5cd02f7",
@@ -182,7 +168,7 @@
       "season": 33,
       "rating": 118373,
       "isCurrentSeason": true,
-      "rank": 13
+      "rank": 12
     },
     {
       "uuid": "6175ef18-2a03-43e3-92a4-e246c1b73c1f",
@@ -192,11 +178,11 @@
       "xpPercent": 47,
       "territories": 0,
       "wars": 44800,
-      "raids": 27122,
+      "raids": 27123,
       "season": 33,
-      "rating": 104790,
+      "rating": 104850,
       "isCurrentSeason": true,
-      "rank": 14
+      "rank": 13
     },
     {
       "uuid": "66c7dca3-5957-4ebb-a470-6beac8889a68",
@@ -210,8 +196,13 @@
       "season": 32,
       "rating": 1302,
       "isCurrentSeason": false,
-      "rank": 15
+      "rank": 14
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "name": "The Aquarium",
+      "error": "HTTP 500"
+    }
+  ]
 }
