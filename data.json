@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T18:40:34.598Z",
+  "updated": "2026-12-12T18:45:33.881Z",
   "season": 33,
   "guilds": [
     {
@@ -9,10 +9,10 @@
       "level": 271,
       "xpPercent": 37,
       "territories": 56,
-      "wars": 188455,
+      "wars": 188456,
       "raids": 184919,
       "season": 33,
-      "rating": 12369110,
+      "rating": 12372320,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,11 +22,11 @@
       "prefix": "PLHR",
       "level": 85,
       "xpPercent": 18,
-      "territories": 62,
-      "wars": 45068,
+      "territories": 65,
+      "wars": 45076,
       "raids": 3615,
       "season": 33,
-      "rating": 9830849,
+      "rating": 9834449,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -40,7 +40,7 @@
       "wars": 250109,
       "raids": 41274,
       "season": 33,
-      "rating": 8559659,
+      "rating": 8561615,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -68,7 +68,7 @@
       "wars": 123962,
       "raids": 25859,
       "season": 33,
-      "rating": 7509717,
+      "rating": 7511193,
       "isCurrentSeason": true,
       "rank": 5
     },
