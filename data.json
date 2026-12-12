@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T16:10:36.551Z",
+  "updated": "2026-12-12T16:15:37.788Z",
   "season": 33,
   "guilds": [
     {
@@ -8,11 +8,11 @@
       "prefix": "SEQ",
       "level": 271,
       "xpPercent": 37,
-      "territories": 71,
-      "wars": 188426,
+      "territories": 70,
+      "wars": 188427,
       "raids": 184919,
       "season": 33,
-      "rating": 12283177,
+      "rating": 12286626,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,11 +22,11 @@
       "prefix": "PLHR",
       "level": 85,
       "xpPercent": 18,
-      "territories": 54,
+      "territories": 53,
       "wars": 44841,
       "raids": 3615,
       "season": 33,
-      "rating": 9668429,
+      "rating": 9671534,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -40,7 +40,7 @@
       "wars": 250043,
       "raids": 41274,
       "season": 33,
-      "rating": 8462077,
+      "rating": 8464315,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -68,7 +68,7 @@
       "wars": 123962,
       "raids": 25859,
       "season": 33,
-      "rating": 7453998,
+      "rating": 7455843,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -80,9 +80,9 @@
       "xpPercent": 83,
       "territories": 0,
       "wars": 187312,
-      "raids": 99438,
+      "raids": 99440,
       "season": 33,
-      "rating": 3984068,
+      "rating": 3984508,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -94,9 +94,9 @@
       "xpPercent": 24,
       "territories": 0,
       "wars": 765,
-      "raids": 41858,
+      "raids": 41860,
       "season": 33,
-      "rating": 2833192,
+      "rating": 2833712,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -143,6 +143,20 @@
       "rank": 10
     },
     {
+      "uuid": "2f5671c7-0fc8-4503-87fd-651d25db996a",
+      "name": "The Aquarium",
+      "prefix": "TAq",
+      "level": 144,
+      "xpPercent": 40,
+      "territories": 0,
+      "wars": 171096,
+      "raids": 24500,
+      "season": 33,
+      "rating": 810570,
+      "isCurrentSeason": true,
+      "rank": 11
+    },
+    {
       "uuid": "266c9cf8-df07-41b0-b927-ce3402b88abe",
       "name": "KongoBoys",
       "prefix": "DUDE",
@@ -154,7 +168,7 @@
       "season": 33,
       "rating": 446905,
       "isCurrentSeason": true,
-      "rank": 11
+      "rank": 12
     },
     {
       "uuid": "4f434df0-87b0-4a31-8bd4-83a6b5cd02f7",
@@ -168,7 +182,7 @@
       "season": 33,
       "rating": 118373,
       "isCurrentSeason": true,
-      "rank": 12
+      "rank": 13
     },
     {
       "uuid": "6175ef18-2a03-43e3-92a4-e246c1b73c1f",
@@ -182,7 +196,7 @@
       "season": 33,
       "rating": 104790,
       "isCurrentSeason": true,
-      "rank": 13
+      "rank": 14
     },
     {
       "uuid": "66c7dca3-5957-4ebb-a470-6beac8889a68",
@@ -196,13 +210,8 @@
       "season": 32,
       "rating": 1302,
       "isCurrentSeason": false,
-      "rank": 14
+      "rank": 15
     }
   ],
-  "errors": [
-    {
-      "name": "The Aquarium",
-      "error": "HTTP 500"
-    }
-  ]
+  "errors": []
 }
