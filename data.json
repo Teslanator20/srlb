@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T16:35:32.491Z",
+  "updated": "2026-12-12T16:40:35.044Z",
   "season": 33,
   "guilds": [
     {
@@ -8,11 +8,11 @@
       "prefix": "SEQ",
       "level": 271,
       "xpPercent": 37,
-      "territories": 68,
+      "territories": 69,
       "wars": 188433,
       "raids": 184919,
       "season": 33,
-      "rating": 12298550,
+      "rating": 12301034,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,11 +22,11 @@
       "prefix": "PLHR",
       "level": 85,
       "xpPercent": 18,
-      "territories": 45,
-      "wars": 44902,
+      "territories": 51,
+      "wars": 44909,
       "raids": 3615,
       "season": 33,
-      "rating": 9691496,
+      "rating": 9697216,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -36,11 +36,11 @@
       "prefix": "AVO",
       "level": 143,
       "xpPercent": 82,
-      "territories": 40,
-      "wars": 250054,
+      "territories": 45,
+      "wars": 250060,
       "raids": 41274,
       "season": 33,
-      "rating": 8475447,
+      "rating": 8481507,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -68,7 +68,7 @@
       "wars": 123962,
       "raids": 25859,
       "season": 33,
-      "rating": 7463223,
+      "rating": 7464699,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -152,7 +152,7 @@
       "wars": 101842,
       "raids": 7855,
       "season": 33,
-      "rating": 446955,
+      "rating": 447065,
       "isCurrentSeason": true,
       "rank": 11
     },
@@ -180,7 +180,7 @@
       "wars": 44800,
       "raids": 27123,
       "season": 33,
-      "rating": 104850,
+      "rating": 104910,
       "isCurrentSeason": true,
       "rank": 13
     },
