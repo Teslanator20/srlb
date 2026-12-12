@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T16:15:37.788Z",
+  "updated": "2026-12-12T16:20:39.720Z",
   "season": 33,
   "guilds": [
     {
@@ -8,11 +8,11 @@
       "prefix": "SEQ",
       "level": 271,
       "xpPercent": 37,
-      "territories": 70,
+      "territories": 69,
       "wars": 188427,
       "raids": 184919,
       "season": 33,
-      "rating": 12286626,
+      "rating": 12289764,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,11 +22,11 @@
       "prefix": "PLHR",
       "level": 85,
       "xpPercent": 18,
-      "territories": 53,
-      "wars": 44841,
+      "territories": 49,
+      "wars": 44854,
       "raids": 3615,
       "season": 33,
-      "rating": 9671534,
+      "rating": 9677186,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -36,11 +36,11 @@
       "prefix": "AVO",
       "level": 143,
       "xpPercent": 82,
-      "territories": 32,
+      "territories": 35,
       "wars": 250043,
       "raids": 41274,
       "season": 33,
-      "rating": 8464315,
+      "rating": 8467278,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -68,7 +68,7 @@
       "wars": 123962,
       "raids": 25859,
       "season": 33,
-      "rating": 7455843,
+      "rating": 7458057,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -77,12 +77,12 @@
       "name": "Aequitas",
       "prefix": "Aeq",
       "level": 192,
-      "xpPercent": 83,
+      "xpPercent": 84,
       "territories": 0,
       "wars": 187312,
       "raids": 99440,
       "season": 33,
-      "rating": 3984508,
+      "rating": 3984948,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -96,7 +96,7 @@
       "wars": 765,
       "raids": 41860,
       "season": 33,
-      "rating": 2833712,
+      "rating": 2833822,
       "isCurrentSeason": true,
       "rank": 7
     },
