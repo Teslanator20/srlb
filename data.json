@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T20:05:31.398Z",
+  "updated": "2026-12-12T20:10:36.858Z",
   "season": 33,
   "guilds": [
     {
@@ -12,7 +12,7 @@
       "wars": 188461,
       "raids": 184919,
       "season": 33,
-      "rating": 12412795,
+      "rating": 12415705,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,11 +22,11 @@
       "prefix": "PLHR",
       "level": 85,
       "xpPercent": 18,
-      "territories": 66,
-      "wars": 45183,
+      "territories": 70,
+      "wars": 45184,
       "raids": 3615,
       "season": 33,
-      "rating": 9912027,
+      "rating": 9919525,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -36,11 +36,11 @@
       "prefix": "AVO",
       "level": 143,
       "xpPercent": 82,
-      "territories": 67,
+      "territories": 65,
       "wars": 250115,
       "raids": 41274,
       "season": 33,
-      "rating": 8603671,
+      "rating": 8605719,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -48,13 +48,13 @@
       "uuid": "02d32ee5-0ee7-465b-96eb-ccf68176e5dc",
       "name": "Paladins United",
       "prefix": "PUN",
-      "level": 135,
-      "xpPercent": 100,
-      "territories": 2,
-      "wars": 38424,
+      "level": 136,
+      "xpPercent": 0,
+      "territories": 1,
+      "wars": 38425,
       "raids": 34559,
       "season": 33,
-      "rating": 7798962,
+      "rating": 7799892,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -68,7 +68,7 @@
       "wars": 123962,
       "raids": 25859,
       "season": 33,
-      "rating": 7540344,
+      "rating": 7542558,
       "isCurrentSeason": true,
       "rank": 5
     },
