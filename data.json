@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T23:55:32.178Z",
+  "updated": "2026-12-12T00:00:59.767Z",
   "season": 33,
   "guilds": [
     {
@@ -8,11 +8,11 @@
       "prefix": "SEQ",
       "level": 271,
       "xpPercent": 33,
-      "territories": 59,
-      "wars": 187938,
+      "territories": 58,
+      "wars": 187940,
       "raids": 184877,
       "season": 33,
-      "rating": 11730458,
+      "rating": 11731899,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,11 +22,11 @@
       "prefix": "PLHR",
       "level": 85,
       "xpPercent": 18,
-      "territories": 47,
-      "wars": 44224,
+      "territories": 46,
+      "wars": 44226,
       "raids": 3615,
       "season": 33,
-      "rating": 9090154,
+      "rating": 9091449,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -40,7 +40,7 @@
       "wars": 250019,
       "raids": 41200,
       "season": 33,
-      "rating": 8143335,
+      "rating": 8144081,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -64,11 +64,11 @@
       "prefix": "ANO",
       "level": 129,
       "xpPercent": 44,
-      "territories": 32,
+      "territories": 31,
       "wars": 123956,
       "raids": 25859,
       "season": 33,
-      "rating": 7149017,
+      "rating": 7150126,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -119,12 +119,12 @@
       "name": "Cirrus",
       "prefix": "Crrs",
       "level": 104,
-      "xpPercent": 44,
+      "xpPercent": 45,
       "territories": 0,
       "wars": 15395,
       "raids": 9640,
       "season": 33,
-      "rating": 1108009,
+      "rating": 1108169,
       "isCurrentSeason": true,
       "rank": 9
     },
@@ -152,7 +152,7 @@
       "wars": 171031,
       "raids": 24469,
       "season": 33,
-      "rating": 754235,
+      "rating": 754345,
       "isCurrentSeason": true,
       "rank": 11
     },
@@ -166,7 +166,7 @@
       "wars": 101842,
       "raids": 7846,
       "season": 33,
-      "rating": 444875,
+      "rating": 444925,
       "isCurrentSeason": true,
       "rank": 12
     },
