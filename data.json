@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T02:15:40.121Z",
+  "updated": "2026-12-13T02:20:32.928Z",
   "season": 33,
   "guilds": [
     {
@@ -8,11 +8,11 @@
       "prefix": "SEQ",
       "level": 271,
       "xpPercent": 39,
-      "territories": 58,
+      "territories": 59,
       "wars": 188547,
       "raids": 184942,
       "season": 33,
-      "rating": 12626698,
+      "rating": 12629010,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -26,7 +26,7 @@
       "wars": 45363,
       "raids": 3616,
       "season": 33,
-      "rating": 10152209,
+      "rating": 10153893,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -40,7 +40,7 @@
       "wars": 250139,
       "raids": 41274,
       "season": 33,
-      "rating": 8783229,
+      "rating": 8784993,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -49,12 +49,12 @@
       "name": "Paladins United",
       "prefix": "PUN",
       "level": 136,
-      "xpPercent": 1,
+      "xpPercent": 2,
       "territories": 0,
       "wars": 38425,
       "raids": 34574,
       "season": 33,
-      "rating": 7804992,
+      "rating": 7805292,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -68,7 +68,7 @@
       "wars": 123973,
       "raids": 25859,
       "season": 33,
-      "rating": 7679891,
+      "rating": 7681696,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -110,7 +110,7 @@
       "wars": 75035,
       "raids": 18322,
       "season": 33,
-      "rating": 2179031,
+      "rating": 2179141,
       "isCurrentSeason": true,
       "rank": 8
     },
@@ -134,11 +134,11 @@
       "prefix": "Zamn",
       "level": 124,
       "xpPercent": 74,
-      "territories": 4,
-      "wars": 5351,
+      "territories": 6,
+      "wars": 5352,
       "raids": 35262,
       "season": 33,
-      "rating": 886235,
+      "rating": 887827,
       "isCurrentSeason": true,
       "rank": 10
     },
@@ -148,11 +148,11 @@
       "prefix": "TAq",
       "level": 144,
       "xpPercent": 41,
-      "territories": 1,
+      "territories": 3,
       "wars": 171104,
       "raids": 24507,
       "season": 33,
-      "rating": 818282,
+      "rating": 819542,
       "isCurrentSeason": true,
       "rank": 11
     },
