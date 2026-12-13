@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T09:40:33.708Z",
+  "updated": "2026-12-13T09:45:35.331Z",
   "season": 33,
   "guilds": [
     {
@@ -10,7 +10,7 @@
       "xpPercent": 40,
       "territories": 32,
       "wars": 188611,
-      "raids": 184959,
+      "raids": 184960,
       "season": 33,
       "rating": 12726866,
       "isCurrentSeason": true,
@@ -50,7 +50,7 @@
       "prefix": "PUN",
       "level": 136,
       "xpPercent": 2,
-      "territories": 0,
+      "territories": 1,
       "wars": 38425,
       "raids": 34586,
       "season": 33,
@@ -136,7 +136,7 @@
       "xpPercent": 75,
       "territories": 0,
       "wars": 5425,
-      "raids": 35285,
+      "raids": 35286,
       "season": 33,
       "rating": 947358,
       "isCurrentSeason": true,
