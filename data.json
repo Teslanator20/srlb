@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T21:25:31.167Z",
+  "updated": "2026-12-14T21:30:51.037Z",
   "season": 33,
   "guilds": [
     {
@@ -22,7 +22,7 @@
       "prefix": "PLHR",
       "level": 85,
       "xpPercent": 22,
-      "territories": 0,
+      "territories": 1,
       "wars": 45437,
       "raids": 3621,
       "season": 33,
@@ -64,7 +64,7 @@
       "prefix": "ANO",
       "level": 129,
       "xpPercent": 46,
-      "territories": 30,
+      "territories": 32,
       "wars": 124013,
       "raids": 25867,
       "season": 33,
@@ -91,7 +91,7 @@
       "name": "Hesperides",
       "prefix": "HSP",
       "level": 122,
-      "xpPercent": 50,
+      "xpPercent": 51,
       "territories": 0,
       "wars": 765,
       "raids": 42198,
@@ -122,7 +122,7 @@
       "xpPercent": 51,
       "territories": 0,
       "wars": 15395,
-      "raids": 9749,
+      "raids": 9750,
       "season": 33,
       "rating": 1117849,
       "isCurrentSeason": true,
