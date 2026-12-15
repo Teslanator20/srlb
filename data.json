@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T14:05:31.085Z",
+  "updated": "2026-12-15T14:10:45.163Z",
   "season": 33,
   "guilds": [
     {
@@ -8,7 +8,7 @@
       "prefix": "SEQ",
       "level": 271,
       "xpPercent": 56,
-      "territories": 32,
+      "territories": 34,
       "wars": 188611,
       "raids": 185156,
       "season": 33,
@@ -22,7 +22,7 @@
       "prefix": "PLHR",
       "level": 85,
       "xpPercent": 22,
-      "territories": 0,
+      "territories": 1,
       "wars": 45437,
       "raids": 3621,
       "season": 33,
@@ -50,9 +50,9 @@
       "prefix": "PUN",
       "level": 136,
       "xpPercent": 12,
-      "territories": 24,
+      "territories": 30,
       "wars": 38425,
-      "raids": 34655,
+      "raids": 34656,
       "season": 33,
       "rating": 7806502,
       "isCurrentSeason": true,
