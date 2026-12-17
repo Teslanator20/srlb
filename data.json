@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T05:15:44.358Z",
+  "updated": "2026-12-17T05:20:42.145Z",
   "season": 33,
   "guilds": [
     {
@@ -10,7 +10,7 @@
       "xpPercent": 76,
       "territories": 38,
       "wars": 188611,
-      "raids": 185419,
+      "raids": 185421,
       "season": 33,
       "rating": 12726866,
       "isCurrentSeason": true,
@@ -38,7 +38,7 @@
       "xpPercent": 94,
       "territories": 0,
       "wars": 250204,
-      "raids": 41642,
+      "raids": 41643,
       "season": 33,
       "rating": 8875548,
       "isCurrentSeason": true,
@@ -52,7 +52,7 @@
       "xpPercent": 17,
       "territories": 0,
       "wars": 38425,
-      "raids": 34749,
+      "raids": 34750,
       "season": 33,
       "rating": 7806502,
       "isCurrentSeason": true,
@@ -73,20 +73,6 @@
       "rank": 5
     },
     {
-      "uuid": "0dd24dcc-370c-4e27-a1b4-2dfa92e76667",
-      "name": "Aequitas",
-      "prefix": "Aeq",
-      "level": 192,
-      "xpPercent": 91,
-      "territories": 0,
-      "wars": 187312,
-      "raids": 99664,
-      "season": 33,
-      "rating": 3986338,
-      "isCurrentSeason": true,
-      "rank": 6
-    },
-    {
       "uuid": "936a9322-9b4d-4f6e-a145-173cafb57ca4",
       "name": "Hesperides",
       "prefix": "HSP",
@@ -94,25 +80,11 @@
       "xpPercent": 64,
       "territories": 0,
       "wars": 765,
-      "raids": 42406,
+      "raids": 42407,
       "season": 33,
       "rating": 2870062,
       "isCurrentSeason": true,
-      "rank": 7
-    },
-    {
-      "uuid": "22bbeb0e-6043-407f-9385-0203c1e0bfad",
-      "name": "Nerfuria",
-      "prefix": "Nia",
-      "level": 121,
-      "xpPercent": 89,
-      "territories": 34,
-      "wars": 75039,
-      "raids": 18459,
-      "season": 33,
-      "rating": 2182848,
-      "isCurrentSeason": true,
-      "rank": 8
+      "rank": 6
     },
     {
       "uuid": "be22b0e1-2e84-4df5-a610-c4de096bee41",
@@ -126,7 +98,7 @@
       "season": 33,
       "rating": 1117849,
       "isCurrentSeason": true,
-      "rank": 9
+      "rank": 7
     },
     {
       "uuid": "2a9fc9e1-d8d6-4f6d-9a0e-7c96c628c9e6",
@@ -140,7 +112,7 @@
       "season": 33,
       "rating": 947358,
       "isCurrentSeason": true,
-      "rank": 10
+      "rank": 8
     },
     {
       "uuid": "2f5671c7-0fc8-4503-87fd-651d25db996a",
@@ -154,7 +126,7 @@
       "season": 33,
       "rating": 828693,
       "isCurrentSeason": true,
-      "rank": 11
+      "rank": 9
     },
     {
       "uuid": "266c9cf8-df07-41b0-b927-ce3402b88abe",
@@ -168,7 +140,7 @@
       "season": 33,
       "rating": 448875,
       "isCurrentSeason": true,
-      "rank": 12
+      "rank": 10
     },
     {
       "uuid": "4f434df0-87b0-4a31-8bd4-83a6b5cd02f7",
@@ -182,7 +154,7 @@
       "season": 33,
       "rating": 118373,
       "isCurrentSeason": true,
-      "rank": 13
+      "rank": 11
     },
     {
       "uuid": "6175ef18-2a03-43e3-92a4-e246c1b73c1f",
@@ -196,7 +168,7 @@
       "season": 33,
       "rating": 105450,
       "isCurrentSeason": true,
-      "rank": 14
+      "rank": 12
     },
     {
       "uuid": "66c7dca3-5957-4ebb-a470-6beac8889a68",
@@ -210,8 +182,17 @@
       "season": 32,
       "rating": 1302,
       "isCurrentSeason": false,
-      "rank": 15
+      "rank": 13
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "name": "Aeq",
+      "error": "HTTP 500"
+    },
+    {
+      "name": "Nia",
+      "error": "HTTP 500"
+    }
+  ]
 }
