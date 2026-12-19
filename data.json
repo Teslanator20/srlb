@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T15:20:56.465Z",
+  "updated": "2026-12-19T15:25:34.388Z",
   "season": 34,
   "guilds": [
     {
@@ -38,11 +38,25 @@
       "xpPercent": 8,
       "territories": 65,
       "wars": 188863,
-      "raids": 185917,
+      "raids": 185920,
       "season": 34,
-      "rating": 92981,
+      "rating": 93694,
       "isCurrentSeason": true,
       "rank": 3
+    },
+    {
+      "uuid": "22bbeb0e-6043-407f-9385-0203c1e0bfad",
+      "name": "Nerfuria",
+      "prefix": "Nia",
+      "level": 121,
+      "xpPercent": 99,
+      "territories": 86,
+      "wars": 75825,
+      "raids": 18586,
+      "season": 34,
+      "rating": 85120,
+      "isCurrentSeason": true,
+      "rank": 4
     },
     {
       "uuid": "02d32ee5-0ee7-465b-96eb-ccf68176e5dc",
@@ -50,13 +64,13 @@
       "prefix": "PUN",
       "level": 136,
       "xpPercent": 22,
-      "territories": 19,
-      "wars": 38922,
+      "territories": 15,
+      "wars": 38923,
       "raids": 34815,
       "season": 34,
-      "rating": 56326,
+      "rating": 56656,
       "isCurrentSeason": true,
-      "rank": 4
+      "rank": 5
     },
     {
       "uuid": "00ccf9d3-6670-4cd7-a447-f7fec684129d",
@@ -64,13 +78,13 @@
       "prefix": "AVO",
       "level": 144,
       "xpPercent": 6,
-      "territories": 30,
+      "territories": 28,
       "wars": 250400,
-      "raids": 41930,
+      "raids": 41932,
       "season": 34,
-      "rating": 36412,
+      "rating": 36666,
       "isCurrentSeason": true,
-      "rank": 5
+      "rank": 6
     },
     {
       "uuid": "cef53bae-dc42-46aa-8ccf-1b10d282b420",
@@ -82,9 +96,9 @@
       "wars": 124283,
       "raids": 25906,
       "season": 34,
-      "rating": 31314,
+      "rating": 31547,
       "isCurrentSeason": true,
-      "rank": 6
+      "rank": 7
     },
     {
       "uuid": "936a9322-9b4d-4f6e-a145-173cafb57ca4",
@@ -94,11 +108,11 @@
       "xpPercent": 75,
       "territories": 0,
       "wars": 766,
-      "raids": 42579,
+      "raids": 42581,
       "season": 34,
-      "rating": 17668,
+      "rating": 18108,
       "isCurrentSeason": true,
-      "rank": 7
+      "rank": 8
     },
     {
       "uuid": "77fe2851-1e3b-4b78-9a95-6295f1ead642",
@@ -106,13 +120,13 @@
       "prefix": "PLHR",
       "level": 85,
       "xpPercent": 24,
-      "territories": 15,
-      "wars": 45639,
+      "territories": 20,
+      "wars": 45641,
       "raids": 3633,
       "season": 34,
-      "rating": 14553,
+      "rating": 15143,
       "isCurrentSeason": true,
-      "rank": 8
+      "rank": 9
     },
     {
       "uuid": "2a9fc9e1-d8d6-4f6d-9a0e-7c96c628c9e6",
@@ -126,7 +140,7 @@
       "season": 34,
       "rating": 10794,
       "isCurrentSeason": true,
-      "rank": 9
+      "rank": 10
     },
     {
       "uuid": "2f5671c7-0fc8-4503-87fd-651d25db996a",
@@ -134,13 +148,13 @@
       "prefix": "TAq",
       "level": 144,
       "xpPercent": 62,
-      "territories": 3,
-      "wars": 171152,
+      "territories": 4,
+      "wars": 171153,
       "raids": 24851,
       "season": 34,
-      "rating": 9032,
+      "rating": 9125,
       "isCurrentSeason": true,
-      "rank": 10
+      "rank": 11
     },
     {
       "uuid": "be22b0e1-2e84-4df5-a610-c4de096bee41",
@@ -154,7 +168,7 @@
       "season": 34,
       "rating": 8422,
       "isCurrentSeason": true,
-      "rank": 11
+      "rank": 12
     },
     {
       "uuid": "0dd24dcc-370c-4e27-a1b4-2dfa92e76667",
@@ -168,7 +182,7 @@
       "season": 34,
       "rating": 2854,
       "isCurrentSeason": true,
-      "rank": 12
+      "rank": 13
     },
     {
       "uuid": "66c7dca3-5957-4ebb-a470-6beac8889a68",
@@ -182,7 +196,7 @@
       "season": 32,
       "rating": 1302,
       "isCurrentSeason": false,
-      "rank": 13
+      "rank": 14
     },
     {
       "uuid": "6175ef18-2a03-43e3-92a4-e246c1b73c1f",
@@ -192,17 +206,12 @@
       "xpPercent": 51,
       "territories": 0,
       "wars": 44800,
-      "raids": 27196,
+      "raids": 27197,
       "season": 34,
       "rating": 280,
       "isCurrentSeason": true,
-      "rank": 14
+      "rank": 15
     }
   ],
-  "errors": [
-    {
-      "name": "Nia",
-      "error": "HTTP 500"
-    }
-  ]
+  "errors": []
 }
