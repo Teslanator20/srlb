@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T07:35:33.115Z",
+  "updated": "2026-12-19T07:40:38.407Z",
   "season": 34,
   "guilds": [
     {
@@ -50,11 +50,11 @@
       "prefix": "SEQ",
       "level": 272,
       "xpPercent": 6,
-      "territories": 40,
-      "wars": 188765,
+      "territories": 48,
+      "wars": 188771,
       "raids": 185887,
       "season": 34,
-      "rating": 58987,
+      "rating": 59452,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -64,11 +64,11 @@
       "prefix": "Nia",
       "level": 121,
       "xpPercent": 98,
-      "territories": 137,
-      "wars": 75473,
+      "territories": 136,
+      "wars": 75475,
       "raids": 18577,
       "season": 34,
-      "rating": 40208,
+      "rating": 40731,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -78,11 +78,11 @@
       "prefix": "PUN",
       "level": 136,
       "xpPercent": 21,
-      "territories": 56,
+      "territories": 57,
       "wars": 38707,
       "raids": 34804,
       "season": 34,
-      "rating": 27831,
+      "rating": 28099,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -108,9 +108,9 @@
       "xpPercent": 50,
       "territories": 0,
       "wars": 124121,
-      "raids": 25897,
+      "raids": 25898,
       "season": 34,
-      "rating": 15247,
+      "rating": 15327,
       "isCurrentSeason": true,
       "rank": 8
     },
