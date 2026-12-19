@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T01:25:36.037Z",
+  "updated": "2026-12-19T01:30:55.002Z",
   "season": 34,
   "guilds": [
     {
@@ -76,13 +76,13 @@
       "uuid": "ee860b7c-9a1d-49cf-9f19-ab673ba0f23b",
       "name": "Sequoia",
       "prefix": "SEQ",
-      "level": 271,
-      "xpPercent": 100,
-      "territories": 58,
+      "level": 272,
+      "xpPercent": 0,
+      "territories": 59,
       "wars": 188674,
-      "raids": 185793,
+      "raids": 185797,
       "season": 34,
-      "rating": 14535,
+      "rating": 15822,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -92,11 +92,11 @@
       "prefix": "Nia",
       "level": 121,
       "xpPercent": 98,
-      "territories": 30,
-      "wars": 75100,
+      "territories": 34,
+      "wars": 75106,
       "raids": 18577,
       "season": 34,
-      "rating": 4478,
+      "rating": 4860,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -110,23 +110,9 @@
       "wars": 124050,
       "raids": 25896,
       "season": 34,
-      "rating": 4035,
+      "rating": 4192,
       "isCurrentSeason": true,
       "rank": 8
-    },
-    {
-      "uuid": "00ccf9d3-6670-4cd7-a447-f7fec684129d",
-      "name": "Avicia",
-      "prefix": "AVO",
-      "level": 144,
-      "xpPercent": 3,
-      "territories": 24,
-      "wars": 250256,
-      "raids": 41828,
-      "season": 34,
-      "rating": 3671,
-      "isCurrentSeason": true,
-      "rank": 9
     },
     {
       "uuid": "02d32ee5-0ee7-465b-96eb-ccf68176e5dc",
@@ -134,11 +120,25 @@
       "prefix": "PUN",
       "level": 136,
       "xpPercent": 21,
-      "territories": 15,
-      "wars": 38478,
+      "territories": 20,
+      "wars": 38484,
       "raids": 34795,
       "season": 34,
-      "rating": 3486,
+      "rating": 3887,
+      "isCurrentSeason": true,
+      "rank": 9
+    },
+    {
+      "uuid": "00ccf9d3-6670-4cd7-a447-f7fec684129d",
+      "name": "Avicia",
+      "prefix": "AVO",
+      "level": 144,
+      "xpPercent": 3,
+      "territories": 23,
+      "wars": 250257,
+      "raids": 41828,
+      "season": 34,
+      "rating": 3848,
       "isCurrentSeason": true,
       "rank": 10
     },
@@ -162,13 +162,27 @@
       "prefix": "Zamn",
       "level": 124,
       "xpPercent": 86,
-      "territories": 0,
-      "wars": 5426,
+      "territories": 4,
+      "wars": 5430,
       "raids": 35586,
       "season": 34,
-      "rating": 1530,
+      "rating": 1740,
       "isCurrentSeason": true,
       "rank": 12
+    },
+    {
+      "uuid": "77fe2851-1e3b-4b78-9a95-6295f1ead642",
+      "name": "Polish Hussars",
+      "prefix": "PLHR",
+      "level": 85,
+      "xpPercent": 24,
+      "territories": 7,
+      "wars": 45455,
+      "raids": 3633,
+      "season": 34,
+      "rating": 1316,
+      "isCurrentSeason": true,
+      "rank": 13
     },
     {
       "uuid": "66c7dca3-5957-4ebb-a470-6beac8889a68",
@@ -182,7 +196,7 @@
       "season": 32,
       "rating": 1302,
       "isCurrentSeason": false,
-      "rank": 13
+      "rank": 14
     },
     {
       "uuid": "2f5671c7-0fc8-4503-87fd-651d25db996a",
@@ -195,20 +209,6 @@
       "raids": 24831,
       "season": 34,
       "rating": 1180,
-      "isCurrentSeason": true,
-      "rank": 14
-    },
-    {
-      "uuid": "77fe2851-1e3b-4b78-9a95-6295f1ead642",
-      "name": "Polish Hussars",
-      "prefix": "PLHR",
-      "level": 85,
-      "xpPercent": 24,
-      "territories": 6,
-      "wars": 45450,
-      "raids": 3633,
-      "season": 34,
-      "rating": 1118,
       "isCurrentSeason": true,
       "rank": 15
     }
