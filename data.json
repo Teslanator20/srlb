@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T00:05:36.708Z",
-  "season": 33,
+  "updated": "2026-12-19T00:10:42.445Z",
+  "season": 34,
   "guilds": [
     {
       "uuid": "77fe2851-1e3b-4b78-9a95-6295f1ead642",
@@ -13,7 +13,7 @@
       "raids": 3633,
       "season": 33,
       "rating": 10250552,
-      "isCurrentSeason": true,
+      "isCurrentSeason": false,
       "rank": 1
     },
     {
@@ -27,22 +27,8 @@
       "raids": 99753,
       "season": 33,
       "rating": 3986338,
-      "isCurrentSeason": true,
+      "isCurrentSeason": false,
       "rank": 2
-    },
-    {
-      "uuid": "936a9322-9b4d-4f6e-a145-173cafb57ca4",
-      "name": "Hesperides",
-      "prefix": "HSP",
-      "level": 122,
-      "xpPercent": 71,
-      "territories": 0,
-      "wars": 765,
-      "raids": 42527,
-      "season": 33,
-      "rating": 2870062,
-      "isCurrentSeason": true,
-      "rank": 3
     },
     {
       "uuid": "be22b0e1-2e84-4df5-a610-c4de096bee41",
@@ -55,22 +41,8 @@
       "raids": 9850,
       "season": 33,
       "rating": 1117849,
-      "isCurrentSeason": true,
-      "rank": 4
-    },
-    {
-      "uuid": "2a9fc9e1-d8d6-4f6d-9a0e-7c96c628c9e6",
-      "name": "Anime Lovers",
-      "prefix": "Zamn",
-      "level": 124,
-      "xpPercent": 86,
-      "territories": 0,
-      "wars": 5425,
-      "raids": 35575,
-      "season": 33,
-      "rating": 947358,
-      "isCurrentSeason": true,
-      "rank": 5
+      "isCurrentSeason": false,
+      "rank": 3
     },
     {
       "uuid": "2f5671c7-0fc8-4503-87fd-651d25db996a",
@@ -83,8 +55,8 @@
       "raids": 24828,
       "season": 33,
       "rating": 828693,
-      "isCurrentSeason": true,
-      "rank": 6
+      "isCurrentSeason": false,
+      "rank": 4
     },
     {
       "uuid": "266c9cf8-df07-41b0-b927-ce3402b88abe",
@@ -97,8 +69,8 @@
       "raids": 7927,
       "season": 33,
       "rating": 448875,
-      "isCurrentSeason": true,
-      "rank": 7
+      "isCurrentSeason": false,
+      "rank": 5
     },
     {
       "uuid": "4f434df0-87b0-4a31-8bd4-83a6b5cd02f7",
@@ -111,8 +83,8 @@
       "raids": 16655,
       "season": 33,
       "rating": 118373,
-      "isCurrentSeason": true,
-      "rank": 8
+      "isCurrentSeason": false,
+      "rank": 6
     },
     {
       "uuid": "6175ef18-2a03-43e3-92a4-e246c1b73c1f",
@@ -125,8 +97,8 @@
       "raids": 27193,
       "season": 33,
       "rating": 105450,
-      "isCurrentSeason": true,
-      "rank": 9
+      "isCurrentSeason": false,
+      "rank": 7
     },
     {
       "uuid": "66c7dca3-5957-4ebb-a470-6beac8889a68",
@@ -140,7 +112,7 @@
       "season": 32,
       "rating": 1302,
       "isCurrentSeason": false,
-      "rank": 10
+      "rank": 8
     },
     {
       "uuid": "ee860b7c-9a1d-49cf-9f19-ab673ba0f23b",
@@ -148,12 +120,40 @@
       "prefix": "SEQ",
       "level": 271,
       "xpPercent": 98,
-      "territories": 1,
-      "wars": 188614,
+      "territories": 3,
+      "wars": 188616,
       "raids": 185763,
       "season": 34,
-      "rating": 376,
-      "isCurrentSeason": false,
+      "rating": 1152,
+      "isCurrentSeason": true,
+      "rank": 9
+    },
+    {
+      "uuid": "936a9322-9b4d-4f6e-a145-173cafb57ca4",
+      "name": "Hesperides",
+      "prefix": "HSP",
+      "level": 122,
+      "xpPercent": 71,
+      "territories": 0,
+      "wars": 765,
+      "raids": 42528,
+      "season": 34,
+      "rating": 300,
+      "isCurrentSeason": true,
+      "rank": 10
+    },
+    {
+      "uuid": "cef53bae-dc42-46aa-8ccf-1b10d282b420",
+      "name": "Titans Valor",
+      "prefix": "ANO",
+      "level": 129,
+      "xpPercent": 50,
+      "territories": 4,
+      "wars": 124018,
+      "raids": 25896,
+      "season": 34,
+      "rating": 204,
+      "isCurrentSeason": true,
       "rank": 11
     },
     {
@@ -162,12 +162,12 @@
       "prefix": "AVO",
       "level": 144,
       "xpPercent": 3,
-      "territories": 1,
-      "wars": 250207,
+      "territories": 3,
+      "wars": 250209,
       "raids": 41828,
       "season": 34,
-      "rating": 46,
-      "isCurrentSeason": false,
+      "rating": 162,
+      "isCurrentSeason": true,
       "rank": 12
     },
     {
@@ -176,12 +176,12 @@
       "prefix": "Nia",
       "level": 121,
       "xpPercent": 98,
-      "territories": 1,
-      "wars": 75042,
+      "territories": 3,
+      "wars": 75044,
       "raids": 18577,
       "season": 34,
-      "rating": 46,
-      "isCurrentSeason": false,
+      "rating": 162,
+      "isCurrentSeason": true,
       "rank": 13
     },
     {
@@ -190,26 +190,26 @@
       "prefix": "PUN",
       "level": 136,
       "xpPercent": 21,
-      "territories": 1,
-      "wars": 38428,
+      "territories": 3,
+      "wars": 38429,
       "raids": 34795,
       "season": 34,
-      "rating": 46,
-      "isCurrentSeason": false,
+      "rating": 162,
+      "isCurrentSeason": true,
       "rank": 14
     },
     {
-      "uuid": "cef53bae-dc42-46aa-8ccf-1b10d282b420",
-      "name": "Titans Valor",
-      "prefix": "ANO",
-      "level": 129,
-      "xpPercent": 50,
-      "territories": 1,
-      "wars": 124016,
-      "raids": 25896,
+      "uuid": "2a9fc9e1-d8d6-4f6d-9a0e-7c96c628c9e6",
+      "name": "Anime Lovers",
+      "prefix": "Zamn",
+      "level": 124,
+      "xpPercent": 86,
+      "territories": 0,
+      "wars": 5425,
+      "raids": 35575,
       "season": 34,
-      "rating": 46,
-      "isCurrentSeason": false,
+      "rating": 110,
+      "isCurrentSeason": true,
       "rank": 15
     }
   ],
