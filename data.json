@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T03:05:36.104Z",
+  "updated": "2026-12-19T03:10:47.718Z",
   "season": 34,
   "guilds": [
     {
@@ -66,9 +66,9 @@
       "xpPercent": 2,
       "territories": 59,
       "wars": 188679,
-      "raids": 185824,
+      "raids": 185826,
       "season": 34,
-      "rating": 29066,
+      "rating": 30094,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -78,11 +78,11 @@
       "prefix": "Nia",
       "level": 121,
       "xpPercent": 98,
-      "territories": 86,
-      "wars": 75211,
+      "territories": 89,
+      "wars": 75221,
       "raids": 18577,
       "season": 34,
-      "rating": 13050,
+      "rating": 13564,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -92,11 +92,11 @@
       "prefix": "PUN",
       "level": 136,
       "xpPercent": 21,
-      "territories": 17,
-      "wars": 38540,
-      "raids": 34803,
+      "territories": 19,
+      "wars": 38549,
+      "raids": 34804,
       "season": 34,
-      "rating": 10077,
+      "rating": 10426,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -110,7 +110,7 @@
       "wars": 124058,
       "raids": 25896,
       "season": 34,
-      "rating": 8059,
+      "rating": 8283,
       "isCurrentSeason": true,
       "rank": 8
     },
@@ -120,11 +120,11 @@
       "prefix": "AVO",
       "level": 144,
       "xpPercent": 3,
-      "territories": 7,
-      "wars": 250283,
+      "territories": 11,
+      "wars": 250286,
       "raids": 41834,
       "season": 34,
-      "rating": 6451,
+      "rating": 6804,
       "isCurrentSeason": true,
       "rank": 9
     },
@@ -138,7 +138,7 @@
       "wars": 5440,
       "raids": 35586,
       "season": 34,
-      "rating": 4683,
+      "rating": 4797,
       "isCurrentSeason": true,
       "rank": 10
     },
@@ -157,6 +157,20 @@
       "rank": 11
     },
     {
+      "uuid": "2f5671c7-0fc8-4503-87fd-651d25db996a",
+      "name": "The Aquarium",
+      "prefix": "TAq",
+      "level": 144,
+      "xpPercent": 61,
+      "territories": 11,
+      "wars": 171135,
+      "raids": 24840,
+      "season": 34,
+      "rating": 3512,
+      "isCurrentSeason": true,
+      "rank": 12
+    },
+    {
       "uuid": "936a9322-9b4d-4f6e-a145-173cafb57ca4",
       "name": "Hesperides",
       "prefix": "HSP",
@@ -167,20 +181,6 @@
       "raids": 42539,
       "season": 34,
       "rating": 3430,
-      "isCurrentSeason": true,
-      "rank": 12
-    },
-    {
-      "uuid": "2f5671c7-0fc8-4503-87fd-651d25db996a",
-      "name": "The Aquarium",
-      "prefix": "TAq",
-      "level": 144,
-      "xpPercent": 61,
-      "territories": 7,
-      "wars": 171134,
-      "raids": 24839,
-      "season": 34,
-      "rating": 3126,
       "isCurrentSeason": true,
       "rank": 13
     },
