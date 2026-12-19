@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T10:25:33.632Z",
+  "updated": "2026-12-19T10:30:52.243Z",
   "season": 34,
   "guilds": [
     {
@@ -40,7 +40,7 @@
       "wars": 188786,
       "raids": 185899,
       "season": 34,
-      "rating": 71224,
+      "rating": 71279,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -50,11 +50,11 @@
       "prefix": "Nia",
       "level": 121,
       "xpPercent": 98,
-      "territories": 94,
-      "wars": 75531,
+      "territories": 92,
+      "wars": 75535,
       "raids": 18577,
       "season": 34,
-      "rating": 54446,
+      "rating": 55018,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -64,11 +64,11 @@
       "prefix": "PUN",
       "level": 136,
       "xpPercent": 22,
-      "territories": 47,
+      "territories": 48,
       "wars": 38719,
       "raids": 34808,
       "season": 34,
-      "rating": 36500,
+      "rating": 36858,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -78,11 +78,11 @@
       "prefix": "AVO",
       "level": 144,
       "xpPercent": 5,
-      "territories": 0,
-      "wars": 250341,
+      "territories": 1,
+      "wars": 250343,
       "raids": 41910,
       "season": 34,
-      "rating": 20015,
+      "rating": 20099,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -92,11 +92,11 @@
       "prefix": "ANO",
       "level": 129,
       "xpPercent": 50,
-      "territories": 10,
-      "wars": 124164,
+      "territories": 14,
+      "wars": 124167,
       "raids": 25905,
       "season": 34,
-      "rating": 19325,
+      "rating": 19746,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -143,6 +143,20 @@
       "rank": 10
     },
     {
+      "uuid": "be22b0e1-2e84-4df5-a610-c4de096bee41",
+      "name": "Cirrus",
+      "prefix": "Crrs",
+      "level": 104,
+      "xpPercent": 57,
+      "territories": 15,
+      "wars": 15425,
+      "raids": 9850,
+      "season": 34,
+      "rating": 3748,
+      "isCurrentSeason": true,
+      "rank": 11
+    },
+    {
       "uuid": "77fe2851-1e3b-4b78-9a95-6295f1ead642",
       "name": "Polish Hussars",
       "prefix": "PLHR",
@@ -153,20 +167,6 @@
       "raids": 3633,
       "season": 34,
       "rating": 3719,
-      "isCurrentSeason": true,
-      "rank": 11
-    },
-    {
-      "uuid": "be22b0e1-2e84-4df5-a610-c4de096bee41",
-      "name": "Cirrus",
-      "prefix": "Crrs",
-      "level": 104,
-      "xpPercent": 57,
-      "territories": 15,
-      "wars": 15425,
-      "raids": 9850,
-      "season": 34,
-      "rating": 3634,
       "isCurrentSeason": true,
       "rank": 12
     },
