@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T08:45:57.457Z",
+  "updated": "2026-12-19T08:50:40.468Z",
   "season": 34,
   "guilds": [
     {
@@ -36,11 +36,11 @@
       "prefix": "SEQ",
       "level": 272,
       "xpPercent": 6,
-      "territories": 64,
+      "territories": 62,
       "wars": 188784,
       "raids": 185890,
       "season": 34,
-      "rating": 63999,
+      "rating": 64299,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -50,11 +50,11 @@
       "prefix": "Nia",
       "level": 121,
       "xpPercent": 98,
-      "territories": 139,
+      "territories": 136,
       "wars": 75482,
       "raids": 18577,
       "season": 34,
-      "rating": 46205,
+      "rating": 46522,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -63,12 +63,12 @@
       "name": "Paladins United",
       "prefix": "PUN",
       "level": 136,
-      "xpPercent": 21,
-      "territories": 51,
+      "xpPercent": 22,
+      "territories": 49,
       "wars": 38707,
-      "raids": 34807,
+      "raids": 34808,
       "season": 34,
-      "rating": 31604,
+      "rating": 32121,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -96,7 +96,7 @@
       "wars": 124121,
       "raids": 25904,
       "season": 34,
-      "rating": 15807,
+      "rating": 15887,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -185,6 +185,20 @@
       "rank": 13
     },
     {
+      "uuid": "be22b0e1-2e84-4df5-a610-c4de096bee41",
+      "name": "Cirrus",
+      "prefix": "Crrs",
+      "level": 104,
+      "xpPercent": 57,
+      "territories": 3,
+      "wars": 15401,
+      "raids": 9850,
+      "season": 34,
+      "rating": 208,
+      "isCurrentSeason": true,
+      "rank": 14
+    },
+    {
       "uuid": "6175ef18-2a03-43e3-92a4-e246c1b73c1f",
       "name": "The Broken Gasmask",
       "prefix": "TBGM",
@@ -195,20 +209,6 @@
       "raids": 27195,
       "season": 34,
       "rating": 160,
-      "isCurrentSeason": true,
-      "rank": 14
-    },
-    {
-      "uuid": "be22b0e1-2e84-4df5-a610-c4de096bee41",
-      "name": "Cirrus",
-      "prefix": "Crrs",
-      "level": 104,
-      "xpPercent": 57,
-      "territories": 2,
-      "wars": 15401,
-      "raids": 9850,
-      "season": 34,
-      "rating": 124,
       "isCurrentSeason": true,
       "rank": 15
     }
