@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T20:00:57.546Z",
+  "updated": "2026-12-19T20:05:37.622Z",
   "season": 34,
   "guilds": [
     {
@@ -24,9 +24,9 @@
       "xpPercent": 11,
       "territories": 62,
       "wars": 188863,
-      "raids": 185949,
+      "raids": 185950,
       "season": 34,
-      "rating": 117527,
+      "rating": 117822,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -36,11 +36,11 @@
       "prefix": "Nia",
       "level": 121,
       "xpPercent": 99,
-      "territories": 124,
-      "wars": 76045,
+      "territories": 119,
+      "wars": 76049,
       "raids": 18588,
       "season": 34,
-      "rating": 113486,
+      "rating": 113673,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -54,7 +54,7 @@
       "wars": 39025,
       "raids": 34825,
       "season": 34,
-      "rating": 73671,
+      "rating": 73966,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -68,7 +68,7 @@
       "wars": 250445,
       "raids": 41966,
       "season": 34,
-      "rating": 52108,
+      "rating": 52148,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -82,7 +82,7 @@
       "wars": 766,
       "raids": 42647,
       "season": 34,
-      "rating": 43798,
+      "rating": 44508,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -105,12 +105,12 @@
       "name": "Polish Hussars",
       "prefix": "PLHR",
       "level": 85,
-      "xpPercent": 24,
-      "territories": 5,
-      "wars": 45749,
+      "xpPercent": 26,
+      "territories": 15,
+      "wars": 45752,
       "raids": 3633,
       "season": 34,
-      "rating": 22220,
+      "rating": 22785,
       "isCurrentSeason": true,
       "rank": 8
     },
@@ -134,11 +134,11 @@
       "prefix": "TAq",
       "level": 144,
       "xpPercent": 62,
-      "territories": 2,
+      "territories": 0,
       "wars": 171177,
-      "raids": 24851,
+      "raids": 24852,
       "season": 34,
-      "rating": 11883,
+      "rating": 12273,
       "isCurrentSeason": true,
       "rank": 10
     },
