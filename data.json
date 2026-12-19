@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T02:30:55.199Z",
+  "updated": "2026-12-19T02:35:34.053Z",
   "season": 34,
   "guilds": [
     {
@@ -59,32 +59,18 @@
       "rank": 4
     },
     {
-      "uuid": "6175ef18-2a03-43e3-92a4-e246c1b73c1f",
-      "name": "The Broken Gasmask",
-      "prefix": "TBGM",
-      "level": 124,
-      "xpPercent": 50,
-      "territories": 0,
-      "wars": 44800,
-      "raids": 27193,
-      "season": 33,
-      "rating": 105450,
-      "isCurrentSeason": false,
-      "rank": 5
-    },
-    {
       "uuid": "ee860b7c-9a1d-49cf-9f19-ab673ba0f23b",
       "name": "Sequoia",
       "prefix": "SEQ",
       "level": 272,
-      "xpPercent": 1,
-      "territories": 64,
+      "xpPercent": 2,
+      "territories": 59,
       "wars": 188679,
-      "raids": 185814,
+      "raids": 185816,
       "season": 34,
-      "rating": 24694,
+      "rating": 25731,
       "isCurrentSeason": true,
-      "rank": 6
+      "rank": 5
     },
     {
       "uuid": "22bbeb0e-6043-407f-9385-0203c1e0bfad",
@@ -92,13 +78,13 @@
       "prefix": "Nia",
       "level": 121,
       "xpPercent": 98,
-      "territories": 66,
-      "wars": 75192,
+      "territories": 72,
+      "wars": 75195,
       "raids": 18577,
       "season": 34,
-      "rating": 10319,
+      "rating": 10783,
       "isCurrentSeason": true,
-      "rank": 7
+      "rank": 6
     },
     {
       "uuid": "02d32ee5-0ee7-465b-96eb-ccf68176e5dc",
@@ -106,13 +92,13 @@
       "prefix": "PUN",
       "level": 136,
       "xpPercent": 21,
-      "territories": 9,
-      "wars": 38519,
-      "raids": 34800,
+      "territories": 8,
+      "wars": 38521,
+      "raids": 34801,
       "season": 34,
-      "rating": 7980,
+      "rating": 8099,
       "isCurrentSeason": true,
-      "rank": 8
+      "rank": 7
     },
     {
       "uuid": "cef53bae-dc42-46aa-8ccf-1b10d282b420",
@@ -120,13 +106,13 @@
       "prefix": "ANO",
       "level": 129,
       "xpPercent": 50,
-      "territories": 29,
-      "wars": 124052,
+      "territories": 28,
+      "wars": 124054,
       "raids": 25896,
       "season": 34,
-      "rating": 6615,
+      "rating": 6758,
       "isCurrentSeason": true,
-      "rank": 9
+      "rank": 8
     },
     {
       "uuid": "00ccf9d3-6670-4cd7-a447-f7fec684129d",
@@ -134,27 +120,13 @@
       "prefix": "AVO",
       "level": 144,
       "xpPercent": 3,
-      "territories": 1,
-      "wars": 250268,
+      "territories": 0,
+      "wars": 250269,
       "raids": 41828,
       "season": 34,
-      "rating": 5088,
+      "rating": 5106,
       "isCurrentSeason": true,
-      "rank": 10
-    },
-    {
-      "uuid": "77fe2851-1e3b-4b78-9a95-6295f1ead642",
-      "name": "Polish Hussars",
-      "prefix": "PLHR",
-      "level": 85,
-      "xpPercent": 24,
-      "territories": 1,
-      "wars": 45483,
-      "raids": 3633,
-      "season": 34,
-      "rating": 3707,
-      "isCurrentSeason": true,
-      "rank": 11
+      "rank": 9
     },
     {
       "uuid": "2a9fc9e1-d8d6-4f6d-9a0e-7c96c628c9e6",
@@ -166,9 +138,23 @@
       "wars": 5440,
       "raids": 35586,
       "season": 34,
-      "rating": 3661,
+      "rating": 3831,
       "isCurrentSeason": true,
-      "rank": 12
+      "rank": 10
+    },
+    {
+      "uuid": "77fe2851-1e3b-4b78-9a95-6295f1ead642",
+      "name": "Polish Hussars",
+      "prefix": "PLHR",
+      "level": 85,
+      "xpPercent": 24,
+      "territories": 0,
+      "wars": 45483,
+      "raids": 3633,
+      "season": 34,
+      "rating": 3719,
+      "isCurrentSeason": true,
+      "rank": 11
     },
     {
       "uuid": "936a9322-9b4d-4f6e-a145-173cafb57ca4",
@@ -182,7 +168,7 @@
       "season": 34,
       "rating": 2770,
       "isCurrentSeason": true,
-      "rank": 13
+      "rank": 12
     },
     {
       "uuid": "2f5671c7-0fc8-4503-87fd-651d25db996a",
@@ -192,11 +178,11 @@
       "xpPercent": 60,
       "territories": 0,
       "wars": 171122,
-      "raids": 24836,
+      "raids": 24837,
       "season": 34,
       "rating": 2310,
       "isCurrentSeason": true,
-      "rank": 14
+      "rank": 13
     },
     {
       "uuid": "66c7dca3-5957-4ebb-a470-6beac8889a68",
@@ -210,6 +196,20 @@
       "season": 32,
       "rating": 1302,
       "isCurrentSeason": false,
+      "rank": 14
+    },
+    {
+      "uuid": "6175ef18-2a03-43e3-92a4-e246c1b73c1f",
+      "name": "The Broken Gasmask",
+      "prefix": "TBGM",
+      "level": 124,
+      "xpPercent": 50,
+      "territories": 0,
+      "wars": 44800,
+      "raids": 27193,
+      "season": 34,
+      "rating": 80,
+      "isCurrentSeason": true,
       "rank": 15
     }
   ],
