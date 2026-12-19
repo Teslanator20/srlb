@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T20:35:31.459Z",
+  "updated": "2026-12-19T20:40:37.783Z",
   "season": 34,
   "guilds": [
     {
@@ -12,9 +12,23 @@
       "wars": 188863,
       "raids": 185954,
       "season": 34,
-      "rating": 120943,
+      "rating": 121618,
       "isCurrentSeason": true,
       "rank": 1
+    },
+    {
+      "uuid": "22bbeb0e-6043-407f-9385-0203c1e0bfad",
+      "name": "Nerfuria",
+      "prefix": "Nia",
+      "level": 121,
+      "xpPercent": 99,
+      "territories": 112,
+      "wars": 76133,
+      "raids": 18588,
+      "season": 34,
+      "rating": 118672,
+      "isCurrentSeason": true,
+      "rank": 2
     },
     {
       "uuid": "4f434df0-87b0-4a31-8bd4-83a6b5cd02f7",
@@ -28,20 +42,6 @@
       "season": 33,
       "rating": 118373,
       "isCurrentSeason": false,
-      "rank": 2
-    },
-    {
-      "uuid": "22bbeb0e-6043-407f-9385-0203c1e0bfad",
-      "name": "Nerfuria",
-      "prefix": "Nia",
-      "level": 121,
-      "xpPercent": 99,
-      "territories": 110,
-      "wars": 76119,
-      "raids": 18588,
-      "season": 34,
-      "rating": 117799,
-      "isCurrentSeason": true,
       "rank": 3
     },
     {
@@ -54,7 +54,7 @@
       "wars": 39025,
       "raids": 34830,
       "season": 34,
-      "rating": 75985,
+      "rating": 76169,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -64,11 +64,11 @@
       "prefix": "AVO",
       "level": 144,
       "xpPercent": 7,
-      "territories": 1,
-      "wars": 250448,
+      "territories": 3,
+      "wars": 250450,
       "raids": 41966,
       "season": 34,
-      "rating": 52402,
+      "rating": 52528,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -110,7 +110,7 @@
       "wars": 45781,
       "raids": 3633,
       "season": 34,
-      "rating": 25222,
+      "rating": 25468,
       "isCurrentSeason": true,
       "rank": 8
     },
@@ -122,9 +122,9 @@
       "xpPercent": 88,
       "territories": 0,
       "wars": 5440,
-      "raids": 35621,
+      "raids": 35622,
       "season": 34,
-      "rating": 13984,
+      "rating": 14314,
       "isCurrentSeason": true,
       "rank": 9
     },
