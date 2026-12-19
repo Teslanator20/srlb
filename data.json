@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T17:35:31.422Z",
+  "updated": "2026-12-19T17:40:39.567Z",
   "season": 34,
   "guilds": [
     {
@@ -26,7 +26,7 @@
       "wars": 188863,
       "raids": 185937,
       "season": 34,
-      "rating": 105717,
+      "rating": 105964,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -36,11 +36,11 @@
       "prefix": "Nia",
       "level": 121,
       "xpPercent": 99,
-      "territories": 130,
-      "wars": 75959,
+      "territories": 131,
+      "wars": 75969,
       "raids": 18586,
       "season": 34,
-      "rating": 98511,
+      "rating": 99060,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -51,10 +51,10 @@
       "level": 136,
       "xpPercent": 22,
       "territories": 51,
-      "wars": 39012,
+      "wars": 39013,
       "raids": 34815,
       "season": 34,
-      "rating": 64425,
+      "rating": 64650,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -68,7 +68,7 @@
       "wars": 250408,
       "raids": 41951,
       "season": 34,
-      "rating": 44968,
+      "rating": 45118,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -82,7 +82,7 @@
       "wars": 124283,
       "raids": 25906,
       "season": 34,
-      "rating": 36565,
+      "rating": 36760,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -91,12 +91,12 @@
       "name": "Hesperides",
       "prefix": "HSP",
       "level": 122,
-      "xpPercent": 78,
+      "xpPercent": 79,
       "territories": 0,
       "wars": 766,
       "raids": 42616,
       "season": 34,
-      "rating": 32238,
+      "rating": 32948,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -110,7 +110,7 @@
       "wars": 45716,
       "raids": 3633,
       "season": 34,
-      "rating": 20969,
+      "rating": 21029,
       "isCurrentSeason": true,
       "rank": 8
     },
@@ -122,9 +122,9 @@
       "xpPercent": 87,
       "territories": 0,
       "wars": 5440,
-      "raids": 35613,
+      "raids": 35614,
       "season": 34,
-      "rating": 11894,
+      "rating": 12004,
       "isCurrentSeason": true,
       "rank": 9
     },
@@ -192,9 +192,9 @@
       "xpPercent": 51,
       "territories": 0,
       "wars": 44800,
-      "raids": 27199,
+      "raids": 27201,
       "season": 34,
-      "rating": 500,
+      "rating": 580,
       "isCurrentSeason": true,
       "rank": 14
     },
