@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T10:35:31.554Z",
+  "updated": "2026-12-19T10:40:43.856Z",
   "season": 34,
   "guilds": [
     {
@@ -40,7 +40,7 @@
       "wars": 188786,
       "raids": 185900,
       "season": 34,
-      "rating": 71554,
+      "rating": 71637,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -50,11 +50,11 @@
       "prefix": "Nia",
       "level": 121,
       "xpPercent": 98,
-      "territories": 93,
-      "wars": 75537,
+      "territories": 91,
+      "wars": 75540,
       "raids": 18577,
       "season": 34,
-      "rating": 55180,
+      "rating": 55587,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -68,7 +68,7 @@
       "wars": 38719,
       "raids": 34808,
       "season": 34,
-      "rating": 37082,
+      "rating": 37347,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -78,11 +78,11 @@
       "prefix": "AVO",
       "level": 144,
       "xpPercent": 5,
-      "territories": 1,
-      "wars": 250345,
+      "territories": 0,
+      "wars": 250346,
       "raids": 41910,
       "season": 34,
-      "rating": 20343,
+      "rating": 20361,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -92,13 +92,27 @@
       "prefix": "ANO",
       "level": 129,
       "xpPercent": 50,
-      "territories": 14,
-      "wars": 124170,
-      "raids": 25905,
+      "territories": 15,
+      "wars": 124172,
+      "raids": 25906,
       "season": 34,
-      "rating": 19934,
+      "rating": 20260,
       "isCurrentSeason": true,
       "rank": 7
+    },
+    {
+      "uuid": "2a9fc9e1-d8d6-4f6d-9a0e-7c96c628c9e6",
+      "name": "Anime Lovers",
+      "prefix": "Zamn",
+      "level": 124,
+      "xpPercent": 87,
+      "territories": 0,
+      "wars": 5440,
+      "raids": 35599,
+      "season": 34,
+      "rating": 10234,
+      "isCurrentSeason": true,
+      "rank": 8
     },
     {
       "uuid": "936a9322-9b4d-4f6e-a145-173cafb57ca4",
@@ -112,20 +126,6 @@
       "season": 34,
       "rating": 10230,
       "isCurrentSeason": true,
-      "rank": 8
-    },
-    {
-      "uuid": "2a9fc9e1-d8d6-4f6d-9a0e-7c96c628c9e6",
-      "name": "Anime Lovers",
-      "prefix": "Zamn",
-      "level": 124,
-      "xpPercent": 87,
-      "territories": 0,
-      "wars": 5440,
-      "raids": 35599,
-      "season": 34,
-      "rating": 9954,
-      "isCurrentSeason": true,
       "rank": 9
     },
     {
@@ -138,7 +138,7 @@
       "wars": 15425,
       "raids": 9851,
       "season": 34,
-      "rating": 4248,
+      "rating": 4362,
       "isCurrentSeason": true,
       "rank": 10
     },
