@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T10:45:50.086Z",
+  "updated": "2026-12-20T10:50:40.788Z",
   "season": 34,
   "guilds": [
     {
@@ -12,7 +12,7 @@
       "wars": 188999,
       "raids": 186169,
       "season": 34,
-      "rating": 243752,
+      "rating": 243952,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -26,7 +26,7 @@
       "wars": 76793,
       "raids": 18600,
       "season": 34,
-      "rating": 210086,
+      "rating": 210253,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -50,11 +50,11 @@
       "prefix": "AVO",
       "level": 144,
       "xpPercent": 11,
-      "territories": 9,
-      "wars": 250814,
+      "territories": 13,
+      "wars": 250816,
       "raids": 42034,
       "season": 34,
-      "rating": 96058,
+      "rating": 96501,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -65,7 +65,7 @@
       "level": 136,
       "xpPercent": 25,
       "territories": 0,
-      "wars": 39045,
+      "wars": 39046,
       "raids": 34880,
       "season": 34,
       "rating": 93904,
@@ -92,11 +92,11 @@
       "prefix": "ANO",
       "level": 129,
       "xpPercent": 51,
-      "territories": 3,
+      "territories": 2,
       "wars": 124401,
       "raids": 25924,
       "season": 34,
-      "rating": 62366,
+      "rating": 62436,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -107,7 +107,7 @@
       "level": 85,
       "xpPercent": 26,
       "territories": 0,
-      "wars": 46036,
+      "wars": 46037,
       "raids": 3633,
       "season": 34,
       "rating": 45087,
@@ -206,9 +206,9 @@
       "xpPercent": 51,
       "territories": 0,
       "wars": 44800,
-      "raids": 27203,
+      "raids": 27204,
       "season": 34,
-      "rating": 720,
+      "rating": 780,
       "isCurrentSeason": true,
       "rank": 15
     }
