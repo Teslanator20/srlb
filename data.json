@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T18:35:50.088Z",
+  "updated": "2026-12-20T18:45:50.087Z",
   "season": 34,
   "guilds": [
     {
@@ -10,9 +10,9 @@
       "xpPercent": 32,
       "territories": 63,
       "wars": 189022,
-      "raids": 186219,
+      "raids": 186220,
       "season": 34,
-      "rating": 283231,
+      "rating": 284168,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,11 +22,11 @@
       "prefix": "Nia",
       "level": 122,
       "xpPercent": 0,
-      "territories": 3,
-      "wars": 76965,
+      "territories": 5,
+      "wars": 76969,
       "raids": 18608,
       "season": 34,
-      "rating": 234754,
+      "rating": 235010,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -38,9 +38,9 @@
       "xpPercent": 27,
       "territories": 59,
       "wars": 39152,
-      "raids": 34913,
+      "raids": 34914,
       "season": 34,
-      "rating": 123812,
+      "rating": 124403,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -54,7 +54,7 @@
       "wars": 250835,
       "raids": 42066,
       "season": 34,
-      "rating": 121051,
+      "rating": 121123,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -77,12 +77,12 @@
       "name": "Hesperides",
       "prefix": "HSP",
       "level": 122,
-      "xpPercent": 96,
+      "xpPercent": 97,
       "territories": 0,
       "wars": 768,
-      "raids": 42818,
+      "raids": 42822,
       "season": 34,
-      "rating": 107312,
+      "rating": 108522,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -94,9 +94,9 @@
       "xpPercent": 52,
       "territories": 31,
       "wars": 124492,
-      "raids": 25948,
+      "raids": 25949,
       "season": 34,
-      "rating": 86601,
+      "rating": 87410,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -110,7 +110,7 @@
       "wars": 46187,
       "raids": 3637,
       "season": 34,
-      "rating": 66339,
+      "rating": 66760,
       "isCurrentSeason": true,
       "rank": 8
     },
@@ -122,9 +122,9 @@
       "xpPercent": 65,
       "territories": 0,
       "wars": 171228,
-      "raids": 24884,
+      "raids": 24885,
       "season": 34,
-      "rating": 28504,
+      "rating": 28724,
       "isCurrentSeason": true,
       "rank": 9
     },
@@ -138,7 +138,7 @@
       "wars": 5457,
       "raids": 35645,
       "season": 34,
-      "rating": 24475,
+      "rating": 24687,
       "isCurrentSeason": true,
       "rank": 10
     },
@@ -203,12 +203,12 @@
       "name": "The Broken Gasmask",
       "prefix": "TBGM",
       "level": 124,
-      "xpPercent": 51,
+      "xpPercent": 52,
       "territories": 0,
       "wars": 44800,
       "raids": 27206,
       "season": 34,
-      "rating": 900,
+      "rating": 960,
       "isCurrentSeason": true,
       "rank": 15
     }
