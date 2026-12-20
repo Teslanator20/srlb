@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T17:10:41.452Z",
+  "updated": "2026-12-20T17:15:42.937Z",
   "season": 34,
   "guilds": [
     {
@@ -10,9 +10,9 @@
       "xpPercent": 31,
       "territories": 63,
       "wars": 189022,
-      "raids": 186208,
+      "raids": 186210,
       "season": 34,
-      "rating": 275847,
+      "rating": 276225,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -31,6 +31,20 @@
       "rank": 2
     },
     {
+      "uuid": "02d32ee5-0ee7-465b-96eb-ccf68176e5dc",
+      "name": "Paladins United",
+      "prefix": "PUN",
+      "level": 136,
+      "xpPercent": 26,
+      "territories": 58,
+      "wars": 39142,
+      "raids": 34906,
+      "season": 34,
+      "rating": 118638,
+      "isCurrentSeason": true,
+      "rank": 3
+    },
+    {
       "uuid": "4f434df0-87b0-4a31-8bd4-83a6b5cd02f7",
       "name": "TruthSworD",
       "prefix": "Tsd",
@@ -42,20 +56,6 @@
       "season": 33,
       "rating": 118373,
       "isCurrentSeason": false,
-      "rank": 3
-    },
-    {
-      "uuid": "02d32ee5-0ee7-465b-96eb-ccf68176e5dc",
-      "name": "Paladins United",
-      "prefix": "PUN",
-      "level": 136,
-      "xpPercent": 26,
-      "territories": 56,
-      "wars": 39142,
-      "raids": 34906,
-      "season": 34,
-      "rating": 118369,
-      "isCurrentSeason": true,
       "rank": 4
     },
     {
@@ -68,7 +68,7 @@
       "wars": 250834,
       "raids": 42061,
       "season": 34,
-      "rating": 117141,
+      "rating": 117510,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -80,9 +80,9 @@
       "xpPercent": 94,
       "territories": 0,
       "wars": 768,
-      "raids": 42794,
+      "raids": 42796,
       "season": 34,
-      "rating": 97922,
+      "rating": 98302,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -96,7 +96,7 @@
       "wars": 124492,
       "raids": 25939,
       "season": 34,
-      "rating": 81024,
+      "rating": 81332,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -110,7 +110,7 @@
       "wars": 46187,
       "raids": 3637,
       "season": 34,
-      "rating": 62761,
+      "rating": 62929,
       "isCurrentSeason": true,
       "rank": 8
     },
@@ -124,7 +124,7 @@
       "wars": 171226,
       "raids": 24882,
       "season": 34,
-      "rating": 27990,
+      "rating": 28030,
       "isCurrentSeason": true,
       "rank": 9
     },
@@ -138,7 +138,7 @@
       "wars": 5457,
       "raids": 35645,
       "season": 34,
-      "rating": 22673,
+      "rating": 22758,
       "isCurrentSeason": true,
       "rank": 10
     },
