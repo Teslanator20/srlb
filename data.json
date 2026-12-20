@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T00:05:50.838Z",
+  "updated": "2026-12-20T00:10:42.251Z",
   "season": 34,
   "guilds": [
     {
@@ -8,11 +8,11 @@
       "prefix": "SEQ",
       "level": 272,
       "xpPercent": 17,
-      "territories": 69,
-      "wars": 188884,
-      "raids": 186026,
+      "territories": 64,
+      "wars": 188890,
+      "raids": 186030,
       "season": 34,
-      "rating": 157855,
+      "rating": 159373,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,11 +22,11 @@
       "prefix": "Nia",
       "level": 121,
       "xpPercent": 100,
-      "territories": 58,
-      "wars": 76415,
+      "territories": 63,
+      "wars": 76424,
       "raids": 18597,
       "season": 34,
-      "rating": 140197,
+      "rating": 140896,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -51,7 +51,7 @@
       "level": 136,
       "xpPercent": 23,
       "territories": 0,
-      "wars": 39032,
+      "wars": 39033,
       "raids": 34846,
       "season": 34,
       "rating": 86182,
@@ -78,11 +78,11 @@
       "prefix": "AVO",
       "level": 144,
       "xpPercent": 7,
-      "territories": 4,
-      "wars": 250526,
+      "territories": 9,
+      "wars": 250544,
       "raids": 41966,
       "season": 34,
-      "rating": 58474,
+      "rating": 58857,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -96,7 +96,7 @@
       "wars": 124333,
       "raids": 25909,
       "season": 34,
-      "rating": 49020,
+      "rating": 49168,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -106,11 +106,11 @@
       "prefix": "PLHR",
       "level": 85,
       "xpPercent": 26,
-      "territories": 21,
-      "wars": 46011,
+      "territories": 16,
+      "wars": 46016,
       "raids": 3633,
       "season": 34,
-      "rating": 42655,
+      "rating": 42897,
       "isCurrentSeason": true,
       "rank": 8
     },
@@ -171,6 +171,20 @@
       "rank": 12
     },
     {
+      "uuid": "266c9cf8-df07-41b0-b927-ce3402b88abe",
+      "name": "KongoBoys",
+      "prefix": "DUDE",
+      "level": 109,
+      "xpPercent": 82,
+      "territories": 0,
+      "wars": 101842,
+      "raids": 7935,
+      "season": 34,
+      "rating": 1330,
+      "isCurrentSeason": true,
+      "rank": 13
+    },
+    {
       "uuid": "66c7dca3-5957-4ebb-a470-6beac8889a68",
       "name": "Adventure of the bear",
       "prefix": "Bav",
@@ -182,20 +196,6 @@
       "season": 32,
       "rating": 1302,
       "isCurrentSeason": false,
-      "rank": 13
-    },
-    {
-      "uuid": "266c9cf8-df07-41b0-b927-ce3402b88abe",
-      "name": "KongoBoys",
-      "prefix": "DUDE",
-      "level": 109,
-      "xpPercent": 82,
-      "territories": 0,
-      "wars": 101842,
-      "raids": 7935,
-      "season": 34,
-      "rating": 1280,
-      "isCurrentSeason": true,
       "rank": 14
     },
     {
