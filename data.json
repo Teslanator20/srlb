@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T09:05:35.549Z",
+  "updated": "2026-12-20T09:10:45.744Z",
   "season": 34,
   "guilds": [
     {
@@ -8,11 +8,11 @@
       "prefix": "SEQ",
       "level": 272,
       "xpPercent": 28,
-      "territories": 51,
-      "wars": 188985,
+      "territories": 50,
+      "wars": 188988,
       "raids": 186149,
       "season": 34,
-      "rating": 232820,
+      "rating": 233480,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,11 +22,11 @@
       "prefix": "Nia",
       "level": 122,
       "xpPercent": 0,
-      "territories": 157,
+      "territories": 158,
       "wars": 76785,
       "raids": 18600,
       "season": 34,
-      "rating": 200897,
+      "rating": 201461,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -45,6 +45,20 @@
       "rank": 3
     },
     {
+      "uuid": "00ccf9d3-6670-4cd7-a447-f7fec684129d",
+      "name": "Avicia",
+      "prefix": "AVO",
+      "level": 144,
+      "xpPercent": 10,
+      "territories": 10,
+      "wars": 250792,
+      "raids": 42027,
+      "season": 34,
+      "rating": 93369,
+      "isCurrentSeason": true,
+      "rank": 4
+    },
+    {
       "uuid": "02d32ee5-0ee7-465b-96eb-ccf68176e5dc",
       "name": "Paladins United",
       "prefix": "PUN",
@@ -55,20 +69,6 @@
       "raids": 34878,
       "season": 34,
       "rating": 93224,
-      "isCurrentSeason": true,
-      "rank": 4
-    },
-    {
-      "uuid": "00ccf9d3-6670-4cd7-a447-f7fec684129d",
-      "name": "Avicia",
-      "prefix": "AVO",
-      "level": 144,
-      "xpPercent": 10,
-      "territories": 7,
-      "wars": 250788,
-      "raids": 42027,
-      "season": 34,
-      "rating": 93076,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -94,9 +94,9 @@
       "xpPercent": 51,
       "territories": 1,
       "wars": 124394,
-      "raids": 25923,
+      "raids": 25924,
       "season": 34,
-      "rating": 61093,
+      "rating": 61239,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -148,11 +148,11 @@
       "prefix": "Crrs",
       "level": 104,
       "xpPercent": 58,
-      "territories": 2,
+      "territories": 1,
       "wars": 15427,
       "raids": 9862,
       "season": 34,
-      "rating": 9210,
+      "rating": 9242,
       "isCurrentSeason": true,
       "rank": 11
     },
