@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T00:10:50.656Z",
+  "updated": "2026-12-21T00:15:41.456Z",
   "season": 34,
   "guilds": [
     {
@@ -9,10 +9,10 @@
       "level": 272,
       "xpPercent": 38,
       "territories": 65,
-      "wars": 189091,
-      "raids": 186285,
+      "wars": 189100,
+      "raids": 186287,
       "season": 34,
-      "rating": 326129,
+      "rating": 327642,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,11 +22,11 @@
       "prefix": "Nia",
       "level": 122,
       "xpPercent": 1,
-      "territories": 114,
+      "territories": 121,
       "wars": 77463,
       "raids": 18615,
       "season": 34,
-      "rating": 270749,
+      "rating": 271514,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -38,9 +38,9 @@
       "xpPercent": 5,
       "territories": 0,
       "wars": 768,
-      "raids": 42915,
+      "raids": 42918,
       "season": 34,
-      "rating": 145402,
+      "rating": 145812,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -54,7 +54,7 @@
       "wars": 39240,
       "raids": 34927,
       "season": 34,
-      "rating": 144005,
+      "rating": 144281,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -64,11 +64,11 @@
       "prefix": "AVO",
       "level": 144,
       "xpPercent": 12,
-      "territories": 10,
-      "wars": 251007,
+      "territories": 14,
+      "wars": 251020,
       "raids": 42066,
       "season": 34,
-      "rating": 134934,
+      "rating": 135239,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -96,7 +96,7 @@
       "wars": 124568,
       "raids": 25949,
       "season": 34,
-      "rating": 101919,
+      "rating": 102141,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -106,11 +106,11 @@
       "prefix": "PLHR",
       "level": 85,
       "xpPercent": 26,
-      "territories": 11,
+      "territories": 6,
       "wars": 46518,
       "raids": 3637,
       "season": 34,
-      "rating": 93980,
+      "rating": 94107,
       "isCurrentSeason": true,
       "rank": 8
     },
