@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T07:31:06.407Z",
+  "updated": "2026-12-21T07:35:36.560Z",
   "season": 34,
   "guilds": [
     {
@@ -10,9 +10,9 @@
       "xpPercent": 46,
       "territories": 59,
       "wars": 189157,
-      "raids": 186389,
+      "raids": 186392,
       "season": 34,
-      "rating": 384318,
+      "rating": 384620,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,11 +22,11 @@
       "prefix": "Nia",
       "level": 122,
       "xpPercent": 1,
-      "territories": 178,
-      "wars": 77837,
+      "territories": 175,
+      "wars": 77838,
       "raids": 18615,
       "season": 34,
-      "rating": 321221,
+      "rating": 321602,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -45,6 +45,20 @@
       "rank": 3
     },
     {
+      "uuid": "02d32ee5-0ee7-465b-96eb-ccf68176e5dc",
+      "name": "Paladins United",
+      "prefix": "PUN",
+      "level": 136,
+      "xpPercent": 29,
+      "territories": 45,
+      "wars": 39276,
+      "raids": 34927,
+      "season": 34,
+      "rating": 165549,
+      "isCurrentSeason": true,
+      "rank": 4
+    },
+    {
       "uuid": "00ccf9d3-6670-4cd7-a447-f7fec684129d",
       "name": "Avicia",
       "prefix": "AVO",
@@ -55,20 +69,6 @@
       "raids": 42118,
       "season": 34,
       "rating": 165403,
-      "isCurrentSeason": true,
-      "rank": 4
-    },
-    {
-      "uuid": "02d32ee5-0ee7-465b-96eb-ccf68176e5dc",
-      "name": "Paladins United",
-      "prefix": "PUN",
-      "level": 136,
-      "xpPercent": 29,
-      "territories": 45,
-      "wars": 39276,
-      "raids": 34927,
-      "season": 34,
-      "rating": 165294,
       "isCurrentSeason": true,
       "rank": 5
     },
