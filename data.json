@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T06:10:47.742Z",
+  "updated": "2026-12-21T06:15:48.678Z",
   "season": 34,
   "guilds": [
     {
@@ -10,9 +10,9 @@
       "xpPercent": 45,
       "territories": 59,
       "wars": 189152,
-      "raids": 186365,
+      "raids": 186369,
       "season": 34,
-      "rating": 374763,
+      "rating": 375871,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,11 +22,11 @@
       "prefix": "Nia",
       "level": 122,
       "xpPercent": 1,
-      "territories": 190,
-      "wars": 77793,
+      "territories": 193,
+      "wars": 77800,
       "raids": 18615,
       "season": 34,
-      "rating": 311440,
+      "rating": 312295,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "xpPercent": 11,
       "territories": 0,
       "wars": 768,
-      "raids": 42973,
+      "raids": 42974,
       "season": 34,
       "rating": 167682,
       "isCurrentSeason": true,
@@ -50,11 +50,11 @@
       "prefix": "AVO",
       "level": 144,
       "xpPercent": 15,
-      "territories": 3,
+      "territories": 0,
       "wars": 251197,
-      "raids": 42108,
+      "raids": 42110,
       "season": 34,
-      "rating": 163081,
+      "rating": 163423,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -68,7 +68,7 @@
       "wars": 39276,
       "raids": 34927,
       "season": 34,
-      "rating": 161801,
+      "rating": 161985,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -124,7 +124,7 @@
       "wars": 171228,
       "raids": 24927,
       "season": 34,
-      "rating": 43484,
+      "rating": 43864,
       "isCurrentSeason": true,
       "rank": 9
     },
