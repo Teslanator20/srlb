@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T21:01:03.720Z",
+  "updated": "2026-12-21T21:05:49.918Z",
   "season": 34,
   "guilds": [
     {
@@ -10,9 +10,9 @@
       "xpPercent": 54,
       "territories": 60,
       "wars": 189231,
-      "raids": 186516,
+      "raids": 186518,
       "season": 34,
-      "rating": 459014,
+      "rating": 460185,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -24,7 +24,7 @@
       "xpPercent": 4,
       "territories": 0,
       "wars": 78520,
-      "raids": 18627,
+      "raids": 18628,
       "season": 34,
       "rating": 380131,
       "isCurrentSeason": true,
@@ -36,11 +36,11 @@
       "prefix": "PUN",
       "level": 136,
       "xpPercent": 35,
-      "territories": 53,
+      "territories": 54,
       "wars": 39375,
       "raids": 34978,
       "season": 34,
-      "rating": 221174,
+      "rating": 221669,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -50,11 +50,11 @@
       "prefix": "AVO",
       "level": 144,
       "xpPercent": 19,
-      "territories": 20,
-      "wars": 251310,
+      "territories": 18,
+      "wars": 251313,
       "raids": 42134,
       "season": 34,
-      "rating": 197952,
+      "rating": 198280,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -63,12 +63,12 @@
       "name": "Hesperides",
       "prefix": "HSP",
       "level": 123,
-      "xpPercent": 18,
+      "xpPercent": 19,
       "territories": 0,
       "wars": 768,
       "raids": 43019,
       "season": 34,
-      "rating": 186452,
+      "rating": 186862,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -82,7 +82,7 @@
       "wars": 124689,
       "raids": 25965,
       "season": 34,
-      "rating": 136306,
+      "rating": 136865,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -96,7 +96,7 @@
       "wars": 46706,
       "raids": 3638,
       "season": 34,
-      "rating": 123673,
+      "rating": 123843,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -124,7 +124,7 @@
       "wars": 171253,
       "raids": 24969,
       "season": 34,
-      "rating": 57212,
+      "rating": 57322,
       "isCurrentSeason": true,
       "rank": 9
     },
@@ -138,7 +138,7 @@
       "wars": 5457,
       "raids": 35652,
       "season": 34,
-      "rating": 28371,
+      "rating": 28481,
       "isCurrentSeason": true,
       "rank": 10
     },
