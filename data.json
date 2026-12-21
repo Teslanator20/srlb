@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T12:45:43.049Z",
+  "updated": "2026-12-21T12:50:42.643Z",
   "season": 34,
   "guilds": [
     {
@@ -12,7 +12,7 @@
       "wars": 189204,
       "raids": 186433,
       "season": 34,
-      "rating": 412796,
+      "rating": 413097,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,11 +22,11 @@
       "prefix": "Nia",
       "level": 122,
       "xpPercent": 3,
-      "territories": 62,
-      "wars": 78222,
+      "territories": 63,
+      "wars": 78224,
       "raids": 18619,
       "season": 34,
-      "rating": 356441,
+      "rating": 356660,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -40,7 +40,7 @@
       "wars": 39354,
       "raids": 34933,
       "season": 34,
-      "rating": 184230,
+      "rating": 184414,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -54,7 +54,7 @@
       "wars": 251253,
       "raids": 42118,
       "season": 34,
-      "rating": 175528,
+      "rating": 175752,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -96,7 +96,7 @@
       "wars": 124675,
       "raids": 25953,
       "season": 34,
-      "rating": 115667,
+      "rating": 115814,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -147,7 +147,7 @@
       "name": "Cirrus",
       "prefix": "Crrs",
       "level": 104,
-      "xpPercent": 58,
+      "xpPercent": 59,
       "territories": 0,
       "wars": 15431,
       "raids": 9876,
