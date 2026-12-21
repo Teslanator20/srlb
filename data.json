@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T20:35:45.378Z",
+  "updated": "2026-12-21T20:40:53.684Z",
   "season": 34,
   "guilds": [
     {
@@ -12,7 +12,7 @@
       "wars": 189228,
       "raids": 186515,
       "season": 34,
-      "rating": 457300,
+      "rating": 457494,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -26,7 +26,7 @@
       "wars": 78520,
       "raids": 18626,
       "season": 34,
-      "rating": 379471,
+      "rating": 379801,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -36,11 +36,11 @@
       "prefix": "PUN",
       "level": 136,
       "xpPercent": 35,
-      "territories": 53,
+      "territories": 52,
       "wars": 39371,
       "raids": 34972,
       "season": 34,
-      "rating": 218369,
+      "rating": 218551,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -51,10 +51,10 @@
       "level": 144,
       "xpPercent": 19,
       "territories": 4,
-      "wars": 251278,
+      "wars": 251292,
       "raids": 42134,
       "season": 34,
-      "rating": 196162,
+      "rating": 196328,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -68,7 +68,7 @@
       "wars": 768,
       "raids": 43015,
       "season": 34,
-      "rating": 185132,
+      "rating": 185572,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -82,7 +82,7 @@
       "wars": 124689,
       "raids": 25964,
       "season": 34,
-      "rating": 135001,
+      "rating": 135150,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -92,11 +92,11 @@
       "prefix": "PLHR",
       "level": 85,
       "xpPercent": 28,
-      "territories": 48,
+      "territories": 47,
       "wars": 46704,
       "raids": 3638,
       "season": 34,
-      "rating": 122559,
+      "rating": 122820,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -119,12 +119,12 @@
       "name": "The Aquarium",
       "prefix": "TAq",
       "level": 144,
-      "xpPercent": 72,
+      "xpPercent": 73,
       "territories": 0,
       "wars": 171253,
-      "raids": 24963,
+      "raids": 24966,
       "season": 34,
-      "rating": 56282,
+      "rating": 56502,
       "isCurrentSeason": true,
       "rank": 9
     },
@@ -163,7 +163,7 @@
       "level": 192,
       "xpPercent": 96,
       "territories": 0,
-      "wars": 187336,
+      "wars": 187337,
       "raids": 99819,
       "season": 34,
       "rating": 11084,
