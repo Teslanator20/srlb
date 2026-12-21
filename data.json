@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T19:15:48.673Z",
+  "updated": "2026-12-21T19:20:41.155Z",
   "season": 34,
   "guilds": [
     {
@@ -12,7 +12,7 @@
       "wars": 189226,
       "raids": 186502,
       "season": 34,
-      "rating": 449768,
+      "rating": 450764,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -37,10 +37,10 @@
       "level": 136,
       "xpPercent": 34,
       "territories": 53,
-      "wars": 39370,
+      "wars": 39371,
       "raids": 34960,
       "season": 34,
-      "rating": 210711,
+      "rating": 210974,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -50,11 +50,11 @@
       "prefix": "AVO",
       "level": 144,
       "xpPercent": 19,
-      "territories": 28,
-      "wars": 251262,
+      "territories": 30,
+      "wars": 251264,
       "raids": 42134,
       "season": 34,
-      "rating": 193463,
+      "rating": 193689,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -68,7 +68,7 @@
       "wars": 768,
       "raids": 43000,
       "season": 34,
-      "rating": 178092,
+      "rating": 178972,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -82,9 +82,23 @@
       "wars": 124689,
       "raids": 25962,
       "season": 34,
-      "rating": 131160,
+      "rating": 131309,
       "isCurrentSeason": true,
       "rank": 6
+    },
+    {
+      "uuid": "77fe2851-1e3b-4b78-9a95-6295f1ead642",
+      "name": "Polish Hussars",
+      "prefix": "PLHR",
+      "level": 85,
+      "xpPercent": 28,
+      "territories": 52,
+      "wars": 46688,
+      "raids": 3638,
+      "season": 34,
+      "rating": 118638,
+      "isCurrentSeason": true,
+      "rank": 7
     },
     {
       "uuid": "4f434df0-87b0-4a31-8bd4-83a6b5cd02f7",
@@ -98,20 +112,6 @@
       "season": 33,
       "rating": 118373,
       "isCurrentSeason": false,
-      "rank": 7
-    },
-    {
-      "uuid": "77fe2851-1e3b-4b78-9a95-6295f1ead642",
-      "name": "Polish Hussars",
-      "prefix": "PLHR",
-      "level": 85,
-      "xpPercent": 28,
-      "territories": 49,
-      "wars": 46688,
-      "raids": 3638,
-      "season": 34,
-      "rating": 118315,
-      "isCurrentSeason": true,
       "rank": 8
     },
     {
@@ -119,12 +119,12 @@
       "name": "The Aquarium",
       "prefix": "TAq",
       "level": 144,
-      "xpPercent": 71,
-      "territories": 0,
-      "wars": 171251,
-      "raids": 24947,
+      "xpPercent": 72,
+      "territories": 1,
+      "wars": 171253,
+      "raids": 24949,
       "season": 34,
-      "rating": 52222,
+      "rating": 52674,
       "isCurrentSeason": true,
       "rank": 9
     },
