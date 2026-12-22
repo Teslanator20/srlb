@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T04:25:49.998Z",
+  "updated": "2026-12-22T04:30:58.332Z",
   "season": 34,
   "guilds": [
     {
@@ -8,11 +8,11 @@
       "prefix": "SEQ",
       "level": 272,
       "xpPercent": 67,
-      "territories": 65,
+      "territories": 63,
       "wars": 189248,
-      "raids": 186677,
+      "raids": 186681,
       "season": 34,
-      "rating": 540021,
+      "rating": 541643,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,11 +22,11 @@
       "prefix": "Nia",
       "level": 122,
       "xpPercent": 6,
-      "territories": 143,
+      "territories": 145,
       "wars": 78893,
       "raids": 18637,
       "season": 34,
-      "rating": 421356,
+      "rating": 421780,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -40,7 +40,7 @@
       "wars": 39544,
       "raids": 34998,
       "season": 34,
-      "rating": 251442,
+      "rating": 251625,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -64,11 +64,11 @@
       "prefix": "AVO",
       "level": 144,
       "xpPercent": 22,
-      "territories": 3,
-      "wars": 251420,
-      "raids": 42202,
+      "territories": 2,
+      "wars": 251421,
+      "raids": 42203,
       "season": 34,
-      "rating": 221665,
+      "rating": 221993,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -82,7 +82,7 @@
       "wars": 124735,
       "raids": 25974,
       "season": 34,
-      "rating": 156997,
+      "rating": 157021,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -96,7 +96,7 @@
       "wars": 46760,
       "raids": 3638,
       "season": 34,
-      "rating": 134694,
+      "rating": 134756,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -143,6 +143,20 @@
       "rank": 10
     },
     {
+      "uuid": "0dd24dcc-370c-4e27-a1b4-2dfa92e76667",
+      "name": "Aequitas",
+      "prefix": "Aeq",
+      "level": 192,
+      "xpPercent": 96,
+      "territories": 0,
+      "wars": 187337,
+      "raids": 99825,
+      "season": 34,
+      "rating": 11854,
+      "isCurrentSeason": true,
+      "rank": 11
+    },
+    {
       "uuid": "be22b0e1-2e84-4df5-a610-c4de096bee41",
       "name": "Cirrus",
       "prefix": "Crrs",
@@ -154,20 +168,6 @@
       "season": 34,
       "rating": 11848,
       "isCurrentSeason": true,
-      "rank": 11
-    },
-    {
-      "uuid": "0dd24dcc-370c-4e27-a1b4-2dfa92e76667",
-      "name": "Aequitas",
-      "prefix": "Aeq",
-      "level": 192,
-      "xpPercent": 96,
-      "territories": 0,
-      "wars": 187337,
-      "raids": 99824,
-      "season": 34,
-      "rating": 11744,
-      "isCurrentSeason": true,
       "rank": 12
     },
     {
@@ -178,7 +178,7 @@
       "xpPercent": 83,
       "territories": 0,
       "wars": 101842,
-      "raids": 7946,
+      "raids": 7947,
       "season": 34,
       "rating": 2740,
       "isCurrentSeason": true,
@@ -192,9 +192,9 @@
       "xpPercent": 53,
       "territories": 0,
       "wars": 44800,
-      "raids": 27225,
+      "raids": 27226,
       "season": 34,
-      "rating": 2570,
+      "rating": 2630,
       "isCurrentSeason": true,
       "rank": 14
     },
