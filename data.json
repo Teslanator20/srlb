@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T07:50:39.636Z",
+  "updated": "2026-12-22T07:55:33.978Z",
   "season": 34,
   "guilds": [
     {
@@ -12,7 +12,7 @@
       "wars": 189278,
       "raids": 186754,
       "season": 34,
-      "rating": 576725,
+      "rating": 577459,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -23,10 +23,10 @@
       "level": 122,
       "xpPercent": 7,
       "territories": 152,
-      "wars": 79014,
+      "wars": 79015,
       "raids": 18643,
       "season": 34,
-      "rating": 444697,
+      "rating": 445117,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -40,9 +40,23 @@
       "wars": 39571,
       "raids": 34998,
       "season": 34,
-      "rating": 261635,
+      "rating": 261819,
       "isCurrentSeason": true,
       "rank": 3
+    },
+    {
+      "uuid": "00ccf9d3-6670-4cd7-a447-f7fec684129d",
+      "name": "Avicia",
+      "prefix": "AVO",
+      "level": 144,
+      "xpPercent": 23,
+      "territories": 6,
+      "wars": 251509,
+      "raids": 42233,
+      "season": 34,
+      "rating": 233269,
+      "isCurrentSeason": true,
+      "rank": 4
     },
     {
       "uuid": "936a9322-9b4d-4f6e-a145-173cafb57ca4",
@@ -56,20 +70,6 @@
       "season": 34,
       "rating": 233142,
       "isCurrentSeason": true,
-      "rank": 4
-    },
-    {
-      "uuid": "00ccf9d3-6670-4cd7-a447-f7fec684129d",
-      "name": "Avicia",
-      "prefix": "AVO",
-      "level": 144,
-      "xpPercent": 23,
-      "territories": 5,
-      "wars": 251508,
-      "raids": 42233,
-      "season": 34,
-      "rating": 233121,
-      "isCurrentSeason": true,
       "rank": 5
     },
     {
@@ -78,11 +78,11 @@
       "prefix": "ANO",
       "level": 129,
       "xpPercent": 55,
-      "territories": 5,
-      "wars": 124780,
+      "territories": 4,
+      "wars": 124781,
       "raids": 25974,
       "season": 34,
-      "rating": 161067,
+      "rating": 161176,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -96,7 +96,7 @@
       "wars": 46760,
       "raids": 3638,
       "season": 34,
-      "rating": 137654,
+      "rating": 137709,
       "isCurrentSeason": true,
       "rank": 7
     },
