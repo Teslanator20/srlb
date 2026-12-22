@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T18:51:01.301Z",
+  "updated": "2026-12-22T18:55:35.106Z",
   "season": 34,
   "guilds": [
     {
@@ -12,7 +12,7 @@
       "wars": 189356,
       "raids": 186841,
       "season": 34,
-      "rating": 643588,
+      "rating": 643910,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -36,11 +36,11 @@
       "prefix": "PUN",
       "level": 136,
       "xpPercent": 38,
-      "territories": 47,
-      "wars": 39631,
+      "territories": 50,
+      "wars": 39633,
       "raids": 35020,
       "season": 34,
-      "rating": 299881,
+      "rating": 300176,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -50,11 +50,11 @@
       "prefix": "AVO",
       "level": 144,
       "xpPercent": 27,
-      "territories": 31,
+      "territories": 32,
       "wars": 251632,
       "raids": 42302,
       "season": 34,
-      "rating": 268470,
+      "rating": 268732,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -68,7 +68,7 @@
       "wars": 768,
       "raids": 43164,
       "season": 34,
-      "rating": 243452,
+      "rating": 243892,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -78,11 +78,11 @@
       "prefix": "ANO",
       "level": 129,
       "xpPercent": 55,
-      "territories": 39,
+      "territories": 41,
       "wars": 124908,
       "raids": 25974,
       "season": 34,
-      "rating": 188156,
+      "rating": 188454,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -96,7 +96,7 @@
       "wars": 46833,
       "raids": 3638,
       "season": 34,
-      "rating": 162961,
+      "rating": 163129,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -124,7 +124,7 @@
       "wars": 171280,
       "raids": 25036,
       "season": 34,
-      "rating": 76071,
+      "rating": 76531,
       "isCurrentSeason": true,
       "rank": 9
     },
@@ -175,12 +175,12 @@
       "name": "KongoBoys",
       "prefix": "DUDE",
       "level": 109,
-      "xpPercent": 83,
+      "xpPercent": 84,
       "territories": 0,
       "wars": 101842,
       "raids": 7956,
       "season": 34,
-      "rating": 3490,
+      "rating": 3600,
       "isCurrentSeason": true,
       "rank": 13
     },
