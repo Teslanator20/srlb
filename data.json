@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T23:15:51.505Z",
+  "updated": "2026-12-22T23:20:46.754Z",
   "season": 34,
   "guilds": [
     {
@@ -9,10 +9,10 @@
       "level": 272,
       "xpPercent": 88,
       "territories": 60,
-      "wars": 189356,
-      "raids": 186950,
+      "wars": 189360,
+      "raids": 186953,
       "season": 34,
-      "rating": 692585,
+      "rating": 693536,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,11 +22,11 @@
       "prefix": "Nia",
       "level": 122,
       "xpPercent": 7,
-      "territories": 12,
-      "wars": 79265,
+      "territories": 11,
+      "wars": 79267,
       "raids": 18651,
       "season": 34,
-      "rating": 476179,
+      "rating": 476425,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -52,25 +52,11 @@
       "xpPercent": 29,
       "territories": 8,
       "wars": 251687,
-      "raids": 42343,
+      "raids": 42345,
       "season": 34,
-      "rating": 288434,
+      "rating": 288882,
       "isCurrentSeason": true,
       "rank": 4
-    },
-    {
-      "uuid": "936a9322-9b4d-4f6e-a145-173cafb57ca4",
-      "name": "Hesperides",
-      "prefix": "HSP",
-      "level": 123,
-      "xpPercent": 38,
-      "territories": 0,
-      "wars": 768,
-      "raids": 43228,
-      "season": 34,
-      "rating": 267962,
-      "isCurrentSeason": true,
-      "rank": 5
     },
     {
       "uuid": "cef53bae-dc42-46aa-8ccf-1b10d282b420",
@@ -78,13 +64,13 @@
       "prefix": "ANO",
       "level": 129,
       "xpPercent": 55,
-      "territories": 41,
-      "wars": 124943,
+      "territories": 43,
+      "wars": 124946,
       "raids": 25974,
       "season": 34,
-      "rating": 199965,
+      "rating": 200331,
       "isCurrentSeason": true,
-      "rank": 6
+      "rank": 5
     },
     {
       "uuid": "77fe2851-1e3b-4b78-9a95-6295f1ead642",
@@ -96,9 +82,9 @@
       "wars": 46835,
       "raids": 3638,
       "season": 34,
-      "rating": 173937,
+      "rating": 174187,
       "isCurrentSeason": true,
-      "rank": 7
+      "rank": 6
     },
     {
       "uuid": "4f434df0-87b0-4a31-8bd4-83a6b5cd02f7",
@@ -112,7 +98,7 @@
       "season": 33,
       "rating": 118373,
       "isCurrentSeason": false,
-      "rank": 8
+      "rank": 7
     },
     {
       "uuid": "2f5671c7-0fc8-4503-87fd-651d25db996a",
@@ -122,11 +108,11 @@
       "xpPercent": 79,
       "territories": 0,
       "wars": 171280,
-      "raids": 25065,
+      "raids": 25067,
       "season": 34,
-      "rating": 84381,
+      "rating": 84491,
       "isCurrentSeason": true,
-      "rank": 9
+      "rank": 8
     },
     {
       "uuid": "2a9fc9e1-d8d6-4f6d-9a0e-7c96c628c9e6",
@@ -140,7 +126,7 @@
       "season": 34,
       "rating": 34201,
       "isCurrentSeason": true,
-      "rank": 10
+      "rank": 9
     },
     {
       "uuid": "0dd24dcc-370c-4e27-a1b4-2dfa92e76667",
@@ -150,11 +136,11 @@
       "xpPercent": 97,
       "territories": 0,
       "wars": 187338,
-      "raids": 99879,
+      "raids": 99880,
       "season": 34,
-      "rating": 18784,
+      "rating": 18894,
       "isCurrentSeason": true,
-      "rank": 11
+      "rank": 10
     },
     {
       "uuid": "be22b0e1-2e84-4df5-a610-c4de096bee41",
@@ -168,7 +154,7 @@
       "season": 34,
       "rating": 13703,
       "isCurrentSeason": true,
-      "rank": 12
+      "rank": 11
     },
     {
       "uuid": "266c9cf8-df07-41b0-b927-ce3402b88abe",
@@ -182,7 +168,7 @@
       "season": 34,
       "rating": 4040,
       "isCurrentSeason": true,
-      "rank": 13
+      "rank": 12
     },
     {
       "uuid": "6175ef18-2a03-43e3-92a4-e246c1b73c1f",
@@ -192,11 +178,11 @@
       "xpPercent": 53,
       "territories": 0,
       "wars": 44800,
-      "raids": 27237,
+      "raids": 27238,
       "season": 34,
-      "rating": 3590,
+      "rating": 3670,
       "isCurrentSeason": true,
-      "rank": 14
+      "rank": 13
     },
     {
       "uuid": "66c7dca3-5957-4ebb-a470-6beac8889a68",
@@ -210,8 +196,13 @@
       "season": 32,
       "rating": 1302,
       "isCurrentSeason": false,
-      "rank": 15
+      "rank": 14
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "name": "Hesperides",
+      "error": "HTTP 500"
+    }
+  ]
 }
