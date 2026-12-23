@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T20:10:47.450Z",
+  "updated": "2026-12-23T20:15:45.757Z",
   "season": 34,
   "guilds": [
     {
@@ -7,12 +7,12 @@
       "name": "Sequoia",
       "prefix": "SEQ",
       "level": 273,
-      "xpPercent": 7,
+      "xpPercent": 8,
       "territories": 65,
       "wars": 189453,
       "raids": 187243,
       "season": 34,
-      "rating": 838980,
+      "rating": 839952,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -36,11 +36,11 @@
       "prefix": "PUN",
       "level": 136,
       "xpPercent": 40,
-      "territories": 66,
+      "territories": 59,
       "wars": 40059,
       "raids": 35042,
       "season": 34,
-      "rating": 386782,
+      "rating": 387077,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -50,11 +50,11 @@
       "prefix": "AVO",
       "level": 144,
       "xpPercent": 33,
-      "territories": 27,
-      "wars": 252269,
+      "territories": 26,
+      "wars": 252270,
       "raids": 42472,
       "season": 34,
-      "rating": 356658,
+      "rating": 357058,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -82,7 +82,7 @@
       "wars": 125386,
       "raids": 25985,
       "season": 34,
-      "rating": 264886,
+      "rating": 265107,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -92,11 +92,11 @@
       "prefix": "PLHR",
       "level": 85,
       "xpPercent": 30,
-      "territories": 39,
+      "territories": 42,
       "wars": 46893,
       "raids": 3638,
       "season": 34,
-      "rating": 188345,
+      "rating": 188733,
       "isCurrentSeason": true,
       "rank": 7
     },
