@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T14:11:00.326Z",
+  "updated": "2026-12-23T14:15:45.778Z",
   "season": 34,
   "guilds": [
     {
@@ -12,7 +12,7 @@
       "wars": 189414,
       "raids": 187163,
       "season": 34,
-      "rating": 795640,
+      "rating": 796274,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,7 +22,7 @@
       "prefix": "Nia",
       "level": 122,
       "xpPercent": 8,
-      "territories": 0,
+      "territories": 1,
       "wars": 80021,
       "raids": 18664,
       "season": 34,
@@ -40,7 +40,7 @@
       "wars": 39960,
       "raids": 35040,
       "season": 34,
-      "rating": 366299,
+      "rating": 366576,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -49,12 +49,12 @@
       "name": "Avicia",
       "prefix": "AVO",
       "level": 144,
-      "xpPercent": 32,
+      "xpPercent": 33,
       "territories": 26,
-      "wars": 252104,
+      "wars": 252105,
       "raids": 42453,
       "season": 34,
-      "rating": 336581,
+      "rating": 336841,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -78,11 +78,11 @@
       "prefix": "ANO",
       "level": 129,
       "xpPercent": 56,
-      "territories": 48,
+      "territories": 50,
       "wars": 125363,
       "raids": 25979,
       "season": 34,
-      "rating": 246781,
+      "rating": 247143,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -119,7 +119,7 @@
       "name": "The Aquarium",
       "prefix": "TAq",
       "level": 144,
-      "xpPercent": 81,
+      "xpPercent": 82,
       "territories": 0,
       "wars": 171309,
       "raids": 25109,
