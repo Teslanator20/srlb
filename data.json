@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T05:05:36.484Z",
+  "updated": "2026-12-24T05:10:47.392Z",
   "season": 34,
   "guilds": [
     {
@@ -9,10 +9,10 @@
       "level": 273,
       "xpPercent": 26,
       "territories": 60,
-      "wars": 189491,
-      "raids": 187481,
+      "wars": 189493,
+      "raids": 187485,
       "season": 34,
-      "rating": 950342,
+      "rating": 950536,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,11 +22,11 @@
       "prefix": "Nia",
       "level": 122,
       "xpPercent": 10,
-      "territories": 148,
+      "territories": 145,
       "wars": 80368,
       "raids": 18678,
       "season": 34,
-      "rating": 592411,
+      "rating": 592910,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -40,7 +40,7 @@
       "wars": 40193,
       "raids": 35075,
       "season": 34,
-      "rating": 428723,
+      "rating": 429007,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -50,11 +50,11 @@
       "prefix": "AVO",
       "level": 144,
       "xpPercent": 38,
-      "territories": 3,
-      "wars": 252489,
+      "territories": 2,
+      "wars": 252491,
       "raids": 42589,
       "season": 34,
-      "rating": 398826,
+      "rating": 398894,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -66,7 +66,7 @@
       "xpPercent": 67,
       "territories": 0,
       "wars": 768,
-      "raids": 43521,
+      "raids": 43522,
       "season": 34,
       "rating": 389222,
       "isCurrentSeason": true,
@@ -82,7 +82,7 @@
       "wars": 125410,
       "raids": 25985,
       "season": 34,
-      "rating": 282078,
+      "rating": 282114,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -96,7 +96,7 @@
       "wars": 46925,
       "raids": 3638,
       "season": 34,
-      "rating": 202543,
+      "rating": 202603,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -124,7 +124,7 @@
       "wars": 171380,
       "raids": 25153,
       "season": 34,
-      "rating": 115759,
+      "rating": 115886,
       "isCurrentSeason": true,
       "rank": 9
     },
