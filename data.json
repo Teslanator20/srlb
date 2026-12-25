@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T16:40:45.101Z",
+  "updated": "2026-12-25T16:45:45.020Z",
   "season": 34,
   "guilds": [
     {
@@ -12,7 +12,7 @@
       "wars": 189663,
       "raids": 187899,
       "season": 34,
-      "rating": 1200271,
+      "rating": 1200832,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -40,7 +40,7 @@
       "wars": 40593,
       "raids": 35123,
       "season": 34,
-      "rating": 553494,
+      "rating": 553680,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -54,7 +54,7 @@
       "wars": 768,
       "raids": 43767,
       "season": 34,
-      "rating": 493992,
+      "rating": 494872,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -64,11 +64,11 @@
       "prefix": "AVO",
       "level": 144,
       "xpPercent": 44,
-      "territories": 27,
-      "wars": 252801,
+      "territories": 26,
+      "wars": 252802,
       "raids": 42720,
       "season": 34,
-      "rating": 493957,
+      "rating": 494139,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -82,7 +82,7 @@
       "wars": 125588,
       "raids": 25998,
       "season": 34,
-      "rating": 366566,
+      "rating": 366714,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -93,10 +93,10 @@
       "level": 85,
       "xpPercent": 30,
       "territories": 57,
-      "wars": 47038,
+      "wars": 47039,
       "raids": 3642,
       "season": 34,
-      "rating": 262393,
+      "rating": 262582,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -185,6 +185,20 @@
       "rank": 13
     },
     {
+      "uuid": "266c9cf8-df07-41b0-b927-ce3402b88abe",
+      "name": "KongoBoys",
+      "prefix": "DUDE",
+      "level": 109,
+      "xpPercent": 85,
+      "territories": 0,
+      "wars": 101847,
+      "raids": 7985,
+      "season": 34,
+      "rating": 6452,
+      "isCurrentSeason": true,
+      "rank": 14
+    },
+    {
       "uuid": "66c7dca3-5957-4ebb-a470-6beac8889a68",
       "name": "Adventure of the bear",
       "prefix": "Bav",
@@ -196,13 +210,8 @@
       "season": 32,
       "rating": 1302,
       "isCurrentSeason": false,
-      "rank": 14
+      "rank": 15
     }
   ],
-  "errors": [
-    {
-      "name": "DUDE",
-      "error": "HTTP 500"
-    }
-  ]
+  "errors": []
 }
