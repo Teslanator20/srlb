@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T19:55:45.339Z",
+  "updated": "2026-12-25T20:01:06.329Z",
   "season": 34,
   "guilds": [
     {
@@ -8,11 +8,11 @@
       "prefix": "SEQ",
       "level": 273,
       "xpPercent": 60,
-      "territories": 61,
+      "territories": 60,
       "wars": 189694,
       "raids": 187916,
       "season": 34,
-      "rating": 1216048,
+      "rating": 1216292,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -40,7 +40,7 @@
       "wars": 40595,
       "raids": 35137,
       "season": 34,
-      "rating": 567778,
+      "rating": 568057,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -52,7 +52,7 @@
       "xpPercent": 95,
       "territories": 0,
       "wars": 768,
-      "raids": 43805,
+      "raids": 43807,
       "season": 34,
       "rating": 511442,
       "isCurrentSeason": true,
@@ -68,7 +68,7 @@
       "wars": 252870,
       "raids": 42720,
       "season": 34,
-      "rating": 502842,
+      "rating": 503066,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -78,11 +78,11 @@
       "prefix": "ANO",
       "level": 129,
       "xpPercent": 58,
-      "territories": 24,
+      "territories": 15,
       "wars": 125590,
       "raids": 25998,
       "season": 34,
-      "rating": 373844,
+      "rating": 374033,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -96,7 +96,7 @@
       "wars": 47044,
       "raids": 3645,
       "season": 34,
-      "rating": 271862,
+      "rating": 272119,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -106,11 +106,11 @@
       "prefix": "TAq",
       "level": 144,
       "xpPercent": 88,
-      "territories": 8,
-      "wars": 171454,
-      "raids": 25224,
+      "territories": 14,
+      "wars": 171460,
+      "raids": 25226,
       "season": 34,
-      "rating": 152050,
+      "rating": 152539,
       "isCurrentSeason": true,
       "rank": 8
     },
@@ -171,6 +171,20 @@
       "rank": 12
     },
     {
+      "uuid": "266c9cf8-df07-41b0-b927-ce3402b88abe",
+      "name": "KongoBoys",
+      "prefix": "DUDE",
+      "level": 109,
+      "xpPercent": 85,
+      "territories": 0,
+      "wars": 101847,
+      "raids": 7992,
+      "season": 34,
+      "rating": 6812,
+      "isCurrentSeason": true,
+      "rank": 13
+    },
+    {
       "uuid": "6175ef18-2a03-43e3-92a4-e246c1b73c1f",
       "name": "The Broken Gasmask",
       "prefix": "TBGM",
@@ -181,20 +195,6 @@
       "raids": 27265,
       "season": 34,
       "rating": 6800,
-      "isCurrentSeason": true,
-      "rank": 13
-    },
-    {
-      "uuid": "266c9cf8-df07-41b0-b927-ce3402b88abe",
-      "name": "KongoBoys",
-      "prefix": "DUDE",
-      "level": 109,
-      "xpPercent": 85,
-      "territories": 0,
-      "wars": 101847,
-      "raids": 7990,
-      "season": 34,
-      "rating": 6762,
       "isCurrentSeason": true,
       "rank": 14
     },
