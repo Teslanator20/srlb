@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T21:55:36.192Z",
+  "updated": "2026-12-25T22:01:07.388Z",
   "season": 34,
   "guilds": [
     {
@@ -8,11 +8,11 @@
       "prefix": "SEQ",
       "level": 273,
       "xpPercent": 62,
-      "territories": 65,
+      "territories": 64,
       "wars": 189701,
       "raids": 187936,
       "season": 34,
-      "rating": 1229560,
+      "rating": 1230273,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -40,7 +40,7 @@
       "wars": 40595,
       "raids": 35140,
       "season": 34,
-      "rating": 574038,
+      "rating": 574490,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -64,11 +64,11 @@
       "prefix": "AVO",
       "level": 144,
       "xpPercent": 44,
-      "territories": 3,
-      "wars": 252885,
+      "territories": 6,
+      "wars": 252888,
       "raids": 42720,
       "season": 34,
-      "rating": 507014,
+      "rating": 507246,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -78,11 +78,11 @@
       "prefix": "ANO",
       "level": 129,
       "xpPercent": 58,
-      "territories": 21,
-      "wars": 125618,
+      "territories": 24,
+      "wars": 125622,
       "raids": 25998,
       "season": 34,
-      "rating": 375921,
+      "rating": 376265,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -96,7 +96,7 @@
       "wars": 47044,
       "raids": 3645,
       "season": 34,
-      "rating": 276838,
+      "rating": 277172,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -105,12 +105,12 @@
       "name": "The Aquarium",
       "prefix": "TAq",
       "level": 144,
-      "xpPercent": 88,
-      "territories": 9,
+      "xpPercent": 89,
+      "territories": 5,
       "wars": 171475,
       "raids": 25238,
       "season": 34,
-      "rating": 159131,
+      "rating": 159632,
       "isCurrentSeason": true,
       "rank": 8
     },
@@ -138,7 +138,7 @@
       "wars": 5457,
       "raids": 35778,
       "season": 34,
-      "rating": 58561,
+      "rating": 58781,
       "isCurrentSeason": true,
       "rank": 10
     },
@@ -180,7 +180,7 @@
       "wars": 101847,
       "raids": 8003,
       "season": 34,
-      "rating": 7362,
+      "rating": 7422,
       "isCurrentSeason": true,
       "rank": 13
     },
