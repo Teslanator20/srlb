@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T16:31:08.719Z",
+  "updated": "2026-12-25T16:35:33.645Z",
   "season": 34,
   "guilds": [
     {
@@ -12,7 +12,7 @@
       "wars": 189663,
       "raids": 187898,
       "season": 34,
-      "rating": 1199283,
+      "rating": 1199747,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -40,23 +40,9 @@
       "wars": 40593,
       "raids": 35122,
       "season": 34,
-      "rating": 552649,
+      "rating": 553215,
       "isCurrentSeason": true,
       "rank": 3
-    },
-    {
-      "uuid": "00ccf9d3-6670-4cd7-a447-f7fec684129d",
-      "name": "Avicia",
-      "prefix": "AVO",
-      "level": 144,
-      "xpPercent": 44,
-      "territories": 26,
-      "wars": 252798,
-      "raids": 42720,
-      "season": 34,
-      "rating": 493445,
-      "isCurrentSeason": true,
-      "rank": 4
     },
     {
       "uuid": "936a9322-9b4d-4f6e-a145-173cafb57ca4",
@@ -68,7 +54,21 @@
       "wars": 768,
       "raids": 43765,
       "season": 34,
-      "rating": 493112,
+      "rating": 493992,
+      "isCurrentSeason": true,
+      "rank": 4
+    },
+    {
+      "uuid": "00ccf9d3-6670-4cd7-a447-f7fec684129d",
+      "name": "Avicia",
+      "prefix": "AVO",
+      "level": 144,
+      "xpPercent": 44,
+      "territories": 27,
+      "wars": 252799,
+      "raids": 42720,
+      "season": 34,
+      "rating": 493665,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -78,11 +78,11 @@
       "prefix": "ANO",
       "level": 129,
       "xpPercent": 58,
-      "territories": 36,
+      "territories": 34,
       "wars": 125588,
       "raids": 25998,
       "season": 34,
-      "rating": 366187,
+      "rating": 366342,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -92,11 +92,11 @@
       "prefix": "PLHR",
       "level": 85,
       "xpPercent": 30,
-      "territories": 52,
+      "territories": 54,
       "wars": 47038,
       "raids": 3642,
       "season": 34,
-      "rating": 261691,
+      "rating": 261968,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -185,20 +185,6 @@
       "rank": 13
     },
     {
-      "uuid": "266c9cf8-df07-41b0-b927-ce3402b88abe",
-      "name": "KongoBoys",
-      "prefix": "DUDE",
-      "level": 109,
-      "xpPercent": 85,
-      "territories": 0,
-      "wars": 101847,
-      "raids": 7985,
-      "season": 34,
-      "rating": 6452,
-      "isCurrentSeason": true,
-      "rank": 14
-    },
-    {
       "uuid": "66c7dca3-5957-4ebb-a470-6beac8889a68",
       "name": "Adventure of the bear",
       "prefix": "Bav",
@@ -210,8 +196,13 @@
       "season": 32,
       "rating": 1302,
       "isCurrentSeason": false,
-      "rank": 15
+      "rank": 14
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "name": "DUDE",
+      "error": "HTTP 500"
+    }
+  ]
 }
