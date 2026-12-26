@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T20:35:51.099Z",
+  "updated": "2026-12-26T20:40:56.942Z",
   "season": 34,
   "guilds": [
     {
@@ -7,12 +7,12 @@
       "name": "Sequoia",
       "prefix": "SEQ",
       "level": 273,
-      "xpPercent": 80,
+      "xpPercent": 81,
       "territories": 60,
       "wars": 189725,
       "raids": 188195,
       "season": 34,
-      "rating": 1375485,
+      "rating": 1376449,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -26,7 +26,7 @@
       "wars": 81207,
       "raids": 18756,
       "season": 34,
-      "rating": 704431,
+      "rating": 704811,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -36,11 +36,11 @@
       "prefix": "PUN",
       "level": 136,
       "xpPercent": 49,
-      "territories": 42,
-      "wars": 40726,
+      "territories": 48,
+      "wars": 40727,
       "raids": 35170,
       "season": 34,
-      "rating": 645729,
+      "rating": 646179,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -54,7 +54,7 @@
       "wars": 768,
       "raids": 44076,
       "season": 34,
-      "rating": 617782,
+      "rating": 618192,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -64,11 +64,11 @@
       "prefix": "AVO",
       "level": 144,
       "xpPercent": 49,
-      "territories": 3,
-      "wars": 253161,
+      "territories": 4,
+      "wars": 253163,
       "raids": 42840,
       "season": 34,
-      "rating": 559831,
+      "rating": 559927,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -82,7 +82,7 @@
       "wars": 125656,
       "raids": 26016,
       "season": 34,
-      "rating": 435548,
+      "rating": 435696,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -96,7 +96,7 @@
       "wars": 47148,
       "raids": 3650,
       "season": 34,
-      "rating": 320316,
+      "rating": 320481,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -107,7 +107,7 @@
       "level": 144,
       "xpPercent": 93,
       "territories": 0,
-      "wars": 171499,
+      "wars": 171500,
       "raids": 25327,
       "season": 34,
       "rating": 179796,
@@ -138,7 +138,7 @@
       "wars": 5457,
       "raids": 35800,
       "season": 34,
-      "rating": 63071,
+      "rating": 63401,
       "isCurrentSeason": true,
       "rank": 10
     },
