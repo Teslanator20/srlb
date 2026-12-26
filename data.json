@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T19:15:45.247Z",
+  "updated": "2026-12-26T19:20:45.325Z",
   "season": 34,
   "guilds": [
     {
@@ -7,12 +7,12 @@
       "name": "Sequoia",
       "prefix": "SEQ",
       "level": 273,
-      "xpPercent": 78,
+      "xpPercent": 79,
       "territories": 60,
       "wars": 189725,
       "raids": 188169,
       "season": 34,
-      "rating": 1362964,
+      "rating": 1364038,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -36,11 +36,11 @@
       "prefix": "PUN",
       "level": 136,
       "xpPercent": 49,
-      "territories": 26,
-      "wars": 40664,
+      "territories": 20,
+      "wars": 40665,
       "raids": 35167,
       "season": 34,
-      "rating": 640943,
+      "rating": 641188,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -68,7 +68,7 @@
       "wars": 253145,
       "raids": 42840,
       "season": 34,
-      "rating": 558655,
+      "rating": 558691,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -82,7 +82,7 @@
       "wars": 125656,
       "raids": 26013,
       "season": 34,
-      "rating": 431799,
+      "rating": 432020,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -92,11 +92,11 @@
       "prefix": "PLHR",
       "level": 85,
       "xpPercent": 30,
-      "territories": 42,
+      "territories": 44,
       "wars": 47129,
       "raids": 3645,
       "season": 34,
-      "rating": 314568,
+      "rating": 314900,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -110,7 +110,7 @@
       "wars": 171497,
       "raids": 25320,
       "season": 34,
-      "rating": 177818,
+      "rating": 178098,
       "isCurrentSeason": true,
       "rank": 8
     },
@@ -152,7 +152,7 @@
       "wars": 15517,
       "raids": 9928,
       "season": 34,
-      "rating": 35669,
+      "rating": 35770,
       "isCurrentSeason": true,
       "rank": 11
     },
@@ -166,7 +166,7 @@
       "wars": 187348,
       "raids": 99933,
       "season": 34,
-      "rating": 28431,
+      "rating": 28471,
       "isCurrentSeason": true,
       "rank": 12
     },
