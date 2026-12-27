@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T19:01:06.413Z",
+  "updated": "2026-12-27T19:05:37.575Z",
   "season": 34,
   "guilds": [
     {
@@ -7,12 +7,12 @@
       "name": "Sequoia",
       "prefix": "SEQ",
       "level": 274,
-      "xpPercent": 5,
+      "xpPercent": 6,
       "territories": 60,
       "wars": 189802,
-      "raids": 188539,
+      "raids": 188542,
       "season": 34,
-      "rating": 1547860,
+      "rating": 1548494,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -26,7 +26,7 @@
       "wars": 40868,
       "raids": 35204,
       "season": 34,
-      "rating": 723549,
+      "rating": 723730,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -52,7 +52,7 @@
       "xpPercent": 31,
       "territories": 0,
       "wars": 768,
-      "raids": 44211,
+      "raids": 44212,
       "season": 34,
       "rating": 665382,
       "isCurrentSeason": true,
@@ -64,11 +64,11 @@
       "prefix": "AVO",
       "level": 144,
       "xpPercent": 57,
-      "territories": 30,
+      "territories": 29,
       "wars": 253391,
-      "raids": 43030,
+      "raids": 43032,
       "season": 34,
-      "rating": 621278,
+      "rating": 621504,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -80,9 +80,9 @@
       "xpPercent": 63,
       "territories": 34,
       "wars": 125710,
-      "raids": 26050,
+      "raids": 26051,
       "season": 34,
-      "rating": 502039,
+      "rating": 502191,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -96,7 +96,7 @@
       "wars": 47175,
       "raids": 3656,
       "season": 34,
-      "rating": 380372,
+      "rating": 380580,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -110,7 +110,7 @@
       "wars": 171639,
       "raids": 25388,
       "season": 34,
-      "rating": 214417,
+      "rating": 214509,
       "isCurrentSeason": true,
       "rank": 8
     },
@@ -138,7 +138,7 @@
       "wars": 5457,
       "raids": 35852,
       "season": 34,
-      "rating": 74231,
+      "rating": 74341,
       "isCurrentSeason": true,
       "rank": 10
     },
