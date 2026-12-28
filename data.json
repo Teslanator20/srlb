@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T20:50:55.388Z",
+  "updated": "2026-12-28T20:55:35.591Z",
   "season": 34,
   "guilds": [
     {
@@ -10,9 +10,9 @@
       "xpPercent": 36,
       "territories": 60,
       "wars": 189880,
-      "raids": 188943,
+      "raids": 188945,
       "season": 34,
-      "rating": 1748080,
+      "rating": 1748274,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,13 +22,27 @@
       "prefix": "PUN",
       "level": 136,
       "xpPercent": 56,
-      "territories": 63,
+      "territories": 62,
       "wars": 41033,
       "raids": 35242,
       "season": 34,
-      "rating": 794257,
+      "rating": 794456,
       "isCurrentSeason": true,
       "rank": 2
+    },
+    {
+      "uuid": "936a9322-9b4d-4f6e-a145-173cafb57ca4",
+      "name": "Hesperides",
+      "prefix": "HSP",
+      "level": 124,
+      "xpPercent": 52,
+      "territories": 0,
+      "wars": 768,
+      "raids": 44464,
+      "season": 34,
+      "rating": 742282,
+      "isCurrentSeason": true,
+      "rank": 3
     },
     {
       "uuid": "22bbeb0e-6043-407f-9385-0203c1e0bfad",
@@ -42,20 +56,6 @@
       "season": 34,
       "rating": 741424,
       "isCurrentSeason": true,
-      "rank": 3
-    },
-    {
-      "uuid": "936a9322-9b4d-4f6e-a145-173cafb57ca4",
-      "name": "Hesperides",
-      "prefix": "HSP",
-      "level": 124,
-      "xpPercent": 52,
-      "territories": 0,
-      "wars": 768,
-      "raids": 44462,
-      "season": 34,
-      "rating": 741402,
-      "isCurrentSeason": true,
       "rank": 4
     },
     {
@@ -64,11 +64,11 @@
       "prefix": "AVO",
       "level": 144,
       "xpPercent": 65,
-      "territories": 24,
-      "wars": 253731,
+      "territories": 27,
+      "wars": 253732,
       "raids": 43217,
       "season": 34,
-      "rating": 696193,
+      "rating": 696516,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -78,11 +78,11 @@
       "prefix": "ANO",
       "level": 129,
       "xpPercent": 65,
-      "territories": 35,
+      "territories": 32,
       "wars": 125765,
       "raids": 26062,
       "season": 34,
-      "rating": 563607,
+      "rating": 563759,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -91,7 +91,7 @@
       "name": "Polish Hussars",
       "prefix": "PLHR",
       "level": 85,
-      "xpPercent": 32,
+      "xpPercent": 33,
       "territories": 0,
       "wars": 47271,
       "raids": 3661,
@@ -110,7 +110,7 @@
       "wars": 171788,
       "raids": 25447,
       "season": 34,
-      "rating": 247536,
+      "rating": 247616,
       "isCurrentSeason": true,
       "rank": 8
     },
@@ -152,7 +152,7 @@
       "wars": 15525,
       "raids": 9951,
       "season": 34,
-      "rating": 40615,
+      "rating": 40785,
       "isCurrentSeason": true,
       "rank": 11
     },
@@ -180,7 +180,7 @@
       "wars": 101847,
       "raids": 8046,
       "season": 34,
-      "rating": 11462,
+      "rating": 11652,
       "isCurrentSeason": true,
       "rank": 13
     },
@@ -192,9 +192,9 @@
       "xpPercent": 56,
       "territories": 0,
       "wars": 44800,
-      "raids": 27289,
+      "raids": 27291,
       "season": 34,
-      "rating": 8810,
+      "rating": 8920,
       "isCurrentSeason": true,
       "rank": 14
     },
