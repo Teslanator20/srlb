@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T12:10:48.988Z",
+  "updated": "2026-12-29T12:15:51.660Z",
   "season": 34,
   "guilds": [
     {
@@ -10,9 +10,9 @@
       "xpPercent": 52,
       "territories": 60,
       "wars": 189945,
-      "raids": 189173,
+      "raids": 189174,
       "season": 34,
-      "rating": 1858213,
+      "rating": 1858407,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -26,7 +26,7 @@
       "wars": 41211,
       "raids": 35292,
       "season": 34,
-      "rating": 837992,
+      "rating": 838285,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -65,10 +65,10 @@
       "level": 144,
       "xpPercent": 71,
       "territories": 0,
-      "wars": 253857,
-      "raids": 43374,
+      "wars": 253858,
+      "raids": 43375,
       "season": 34,
-      "rating": 732293,
+      "rating": 732513,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -82,7 +82,7 @@
       "wars": 125797,
       "raids": 26070,
       "season": 34,
-      "rating": 603130,
+      "rating": 603351,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -94,7 +94,7 @@
       "xpPercent": 35,
       "territories": 0,
       "wars": 47373,
-      "raids": 3669,
+      "raids": 3670,
       "season": 34,
       "rating": 456864,
       "isCurrentSeason": true,
@@ -136,11 +136,25 @@
       "xpPercent": 2,
       "territories": 0,
       "wars": 5457,
-      "raids": 35915,
+      "raids": 35916,
       "season": 34,
       "rating": 83991,
       "isCurrentSeason": true,
       "rank": 10
+    },
+    {
+      "uuid": "0dd24dcc-370c-4e27-a1b4-2dfa92e76667",
+      "name": "Aequitas",
+      "prefix": "Aeq",
+      "level": 193,
+      "xpPercent": 4,
+      "territories": 0,
+      "wars": 187349,
+      "raids": 100049,
+      "season": 34,
+      "rating": 42113,
+      "isCurrentSeason": true,
+      "rank": 11
     },
     {
       "uuid": "be22b0e1-2e84-4df5-a610-c4de096bee41",
@@ -153,20 +167,6 @@
       "raids": 9957,
       "season": 34,
       "rating": 42055,
-      "isCurrentSeason": true,
-      "rank": 11
-    },
-    {
-      "uuid": "0dd24dcc-370c-4e27-a1b4-2dfa92e76667",
-      "name": "Aequitas",
-      "prefix": "Aeq",
-      "level": 193,
-      "xpPercent": 3,
-      "territories": 0,
-      "wars": 187349,
-      "raids": 100048,
-      "season": 34,
-      "rating": 42003,
       "isCurrentSeason": true,
       "rank": 12
     },
