@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T03:10:36.079Z",
+  "updated": "2026-12-29T03:15:47.561Z",
   "season": 34,
   "guilds": [
     {
@@ -7,12 +7,12 @@
       "name": "Sequoia",
       "prefix": "SEQ",
       "level": 274,
-      "xpPercent": 43,
+      "xpPercent": 44,
       "territories": 60,
       "wars": 189881,
-      "raids": 189030,
+      "raids": 189031,
       "season": 34,
-      "rating": 1794340,
+      "rating": 1794864,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,11 +22,11 @@
       "prefix": "PUN",
       "level": 136,
       "xpPercent": 58,
-      "territories": 55,
+      "territories": 54,
       "wars": 41126,
-      "raids": 35263,
+      "raids": 35264,
       "season": 34,
-      "rating": 818744,
+      "rating": 819069,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -35,12 +35,12 @@
       "name": "Hesperides",
       "prefix": "HSP",
       "level": 124,
-      "xpPercent": 62,
+      "xpPercent": 63,
       "territories": 0,
       "wars": 768,
-      "raids": 44585,
+      "raids": 44587,
       "season": 34,
-      "rating": 787422,
+      "rating": 788302,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -66,9 +66,9 @@
       "xpPercent": 66,
       "territories": 0,
       "wars": 253823,
-      "raids": 43274,
+      "raids": 43275,
       "season": 34,
-      "rating": 711311,
+      "rating": 711751,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -82,7 +82,7 @@
       "wars": 125782,
       "raids": 26070,
       "season": 34,
-      "rating": 581788,
+      "rating": 582061,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -110,7 +110,7 @@
       "wars": 171808,
       "raids": 25479,
       "season": 34,
-      "rating": 261696,
+      "rating": 261815,
       "isCurrentSeason": true,
       "rank": 8
     },
