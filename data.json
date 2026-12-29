@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T03:30:58.181Z",
+  "updated": "2026-12-29T03:35:37.676Z",
   "season": 34,
   "guilds": [
     {
@@ -8,11 +8,11 @@
       "prefix": "SEQ",
       "level": 274,
       "xpPercent": 44,
-      "territories": 56,
-      "wars": 189881,
-      "raids": 189033,
+      "territories": 55,
+      "wars": 189882,
+      "raids": 189035,
       "season": 34,
-      "rating": 1797101,
+      "rating": 1797288,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -22,11 +22,11 @@
       "prefix": "PUN",
       "level": 136,
       "xpPercent": 58,
-      "territories": 50,
+      "territories": 44,
       "wars": 41126,
       "raids": 35264,
       "season": 34,
-      "rating": 819700,
+      "rating": 820094,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -38,9 +38,9 @@
       "xpPercent": 63,
       "territories": 0,
       "wars": 768,
-      "raids": 44587,
+      "raids": 44589,
       "season": 34,
-      "rating": 789182,
+      "rating": 789842,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -50,11 +50,11 @@
       "prefix": "Nia",
       "level": 122,
       "xpPercent": 23,
-      "territories": 0,
-      "wars": 81478,
+      "territories": 2,
+      "wars": 81481,
       "raids": 18814,
       "season": 34,
-      "rating": 745752,
+      "rating": 745876,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -66,9 +66,9 @@
       "xpPercent": 67,
       "territories": 0,
       "wars": 253823,
-      "raids": 43276,
+      "raids": 43278,
       "season": 34,
-      "rating": 712381,
+      "rating": 712571,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -82,7 +82,7 @@
       "wars": 125782,
       "raids": 26070,
       "season": 34,
-      "rating": 582605,
+      "rating": 582761,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -110,7 +110,7 @@
       "wars": 171808,
       "raids": 25479,
       "season": 34,
-      "rating": 262112,
+      "rating": 262191,
       "isCurrentSeason": true,
       "rank": 8
     },
