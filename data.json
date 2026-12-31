@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T16:40:38.092Z",
+  "updated": "2026-12-31T16:45:42.704Z",
   "season": 34,
   "guilds": [
     {
@@ -12,7 +12,7 @@
       "wars": 189989,
       "raids": 189788,
       "season": 34,
-      "rating": 2210068,
+      "rating": 2210702,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -21,12 +21,12 @@
       "name": "Hesperides",
       "prefix": "HSP",
       "level": 125,
-      "xpPercent": 11,
+      "xpPercent": 12,
       "territories": 0,
       "wars": 770,
       "raids": 45120,
       "season": 34,
-      "rating": 998504,
+      "rating": 998944,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -36,11 +36,11 @@
       "prefix": "PUN",
       "level": 136,
       "xpPercent": 65,
-      "territories": 31,
-      "wars": 41679,
+      "territories": 26,
+      "wars": 41691,
       "raids": 35362,
       "season": 34,
-      "rating": 974257,
+      "rating": 974439,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -50,11 +50,11 @@
       "prefix": "AVO",
       "level": 144,
       "xpPercent": 83,
-      "territories": 4,
+      "territories": 5,
       "wars": 254688,
       "raids": 43661,
       "season": 34,
-      "rating": 865728,
+      "rating": 865843,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -68,7 +68,7 @@
       "wars": 81882,
       "raids": 18926,
       "season": 34,
-      "rating": 839596,
+      "rating": 839680,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -82,7 +82,7 @@
       "wars": 125901,
       "raids": 26099,
       "season": 34,
-      "rating": 734867,
+      "rating": 735021,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -161,12 +161,12 @@
       "name": "Cirrus",
       "prefix": "Crrs",
       "level": 104,
-      "xpPercent": 67,
+      "xpPercent": 68,
       "territories": 0,
       "wars": 15527,
       "raids": 9980,
       "season": 34,
-      "rating": 46361,
+      "rating": 46641,
       "isCurrentSeason": true,
       "rank": 12
     },
