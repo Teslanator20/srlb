@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T19:25:33.146Z",
+  "updated": "2027-01-01T19:30:51.676Z",
   "season": 34,
   "guilds": [
     {
@@ -10,9 +10,9 @@
       "xpPercent": 21,
       "territories": 60,
       "wars": 189991,
-      "raids": 190123,
+      "raids": 190124,
       "season": 34,
-      "rating": 2388241,
+      "rating": 2389412,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -24,9 +24,9 @@
       "xpPercent": 28,
       "territories": 0,
       "wars": 770,
-      "raids": 45313,
+      "raids": 45317,
       "season": 34,
-      "rating": 1069124,
+      "rating": 1069234,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -38,9 +38,9 @@
       "xpPercent": 67,
       "territories": 55,
       "wars": 41853,
-      "raids": 35388,
+      "raids": 35389,
       "season": 34,
-      "rating": 1012129,
+      "rating": 1012315,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -54,7 +54,7 @@
       "wars": 81883,
       "raids": 18987,
       "season": 34,
-      "rating": 928405,
+      "rating": 928488,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -64,11 +64,11 @@
       "prefix": "AVO",
       "level": 144,
       "xpPercent": 91,
-      "territories": 3,
-      "wars": 254789,
-      "raids": 43865,
+      "territories": 5,
+      "wars": 254791,
+      "raids": 43867,
       "season": 34,
-      "rating": 912029,
+      "rating": 912534,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -77,12 +77,12 @@
       "name": "Titans Valor",
       "prefix": "ANO",
       "level": 129,
-      "xpPercent": 71,
+      "xpPercent": 72,
       "territories": 31,
       "wars": 125912,
-      "raids": 26128,
+      "raids": 26129,
       "season": 34,
-      "rating": 806193,
+      "rating": 806560,
       "isCurrentSeason": true,
       "rank": 6
     },
