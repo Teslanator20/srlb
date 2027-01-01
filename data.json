@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T00:05:30.599Z",
+  "updated": "2027-01-01T00:10:42.305Z",
   "season": 34,
   "guilds": [
     {
@@ -10,9 +10,9 @@
       "xpPercent": 5,
       "territories": 61,
       "wars": 189990,
-      "raids": 189872,
+      "raids": 189873,
       "season": 34,
-      "rating": 2262465,
+      "rating": 2263100,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -21,12 +21,12 @@
       "name": "Hesperides",
       "prefix": "HSP",
       "level": 125,
-      "xpPercent": 18,
+      "xpPercent": 19,
       "territories": 0,
       "wars": 770,
-      "raids": 45190,
+      "raids": 45192,
       "season": 34,
-      "rating": 1029004,
+      "rating": 1029884,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -36,11 +36,11 @@
       "prefix": "PUN",
       "level": 136,
       "xpPercent": 65,
-      "territories": 4,
-      "wars": 41733,
-      "raids": 35368,
+      "territories": 6,
+      "wars": 41748,
+      "raids": 35369,
       "season": 34,
-      "rating": 981074,
+      "rating": 981304,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -52,7 +52,7 @@
       "xpPercent": 83,
       "territories": 0,
       "wars": 254739,
-      "raids": 43685,
+      "raids": 43686,
       "season": 34,
       "rating": 874136,
       "isCurrentSeason": true,
@@ -68,7 +68,7 @@
       "wars": 81883,
       "raids": 18947,
       "season": 34,
-      "rating": 863172,
+      "rating": 863422,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -82,7 +82,7 @@
       "wars": 125901,
       "raids": 26105,
       "season": 34,
-      "rating": 753663,
+      "rating": 753884,
       "isCurrentSeason": true,
       "rank": 6
     },
