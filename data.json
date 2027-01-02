@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T18:05:29.776Z",
+  "updated": "2027-01-02T18:10:53.853Z",
   "season": 34,
   "guilds": [
     {
@@ -10,9 +10,9 @@
       "xpPercent": 38,
       "territories": 59,
       "wars": 190068,
-      "raids": 190408,
+      "raids": 190409,
       "season": 34,
-      "rating": 2536192,
+      "rating": 2536384,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -24,9 +24,9 @@
       "xpPercent": 42,
       "territories": 0,
       "wars": 770,
-      "raids": 45481,
+      "raids": 45482,
       "season": 34,
-      "rating": 1131524,
+      "rating": 1131934,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -40,7 +40,7 @@
       "wars": 41944,
       "raids": 35415,
       "season": 34,
-      "rating": 1047787,
+      "rating": 1048066,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -63,12 +63,12 @@
       "name": "Avicia",
       "prefix": "AVO",
       "level": 144,
-      "xpPercent": 99,
-      "territories": 0,
-      "wars": 255008,
-      "raids": 44063,
+      "xpPercent": 100,
+      "territories": 2,
+      "wars": 255013,
+      "raids": 44064,
       "season": 34,
-      "rating": 969803,
+      "rating": 970015,
       "isCurrentSeason": true,
       "rank": 5
     },
@@ -82,7 +82,7 @@
       "wars": 125941,
       "raids": 26153,
       "season": 34,
-      "rating": 867441,
+      "rating": 867662,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -108,9 +108,9 @@
       "xpPercent": 15,
       "territories": 0,
       "wars": 172094,
-      "raids": 25758,
+      "raids": 25759,
       "season": 34,
-      "rating": 345879,
+      "rating": 346179,
       "isCurrentSeason": true,
       "rank": 8
     },
