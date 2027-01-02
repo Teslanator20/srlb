@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T14:40:38.484Z",
+  "updated": "2027-01-02T14:45:37.453Z",
   "season": 34,
   "guilds": [
     {
@@ -8,11 +8,11 @@
       "prefix": "SEQ",
       "level": 275,
       "xpPercent": 36,
-      "territories": 67,
-      "wars": 190060,
+      "territories": 66,
+      "wars": 190061,
       "raids": 190382,
       "season": 34,
-      "rating": 2516207,
+      "rating": 2516411,
       "isCurrentSeason": true,
       "rank": 1
     },
@@ -26,7 +26,7 @@
       "wars": 770,
       "raids": 45454,
       "season": 34,
-      "rating": 1121894,
+      "rating": 1122004,
       "isCurrentSeason": true,
       "rank": 2
     },
@@ -40,7 +40,7 @@
       "wars": 41934,
       "raids": 35408,
       "season": 34,
-      "rating": 1037308,
+      "rating": 1037494,
       "isCurrentSeason": true,
       "rank": 3
     },
@@ -50,11 +50,11 @@
       "prefix": "Nia",
       "level": 122,
       "xpPercent": 46,
-      "territories": 11,
-      "wars": 81916,
+      "territories": 13,
+      "wars": 81917,
       "raids": 19092,
       "season": 34,
-      "rating": 973865,
+      "rating": 974121,
       "isCurrentSeason": true,
       "rank": 4
     },
@@ -82,7 +82,7 @@
       "wars": 125941,
       "raids": 26153,
       "season": 34,
-      "rating": 859913,
+      "rating": 860061,
       "isCurrentSeason": true,
       "rank": 6
     },
@@ -92,11 +92,11 @@
       "prefix": "PLHR",
       "level": 85,
       "xpPercent": 39,
-      "territories": 4,
+      "territories": 2,
       "wars": 47807,
       "raids": 3692,
       "season": 34,
-      "rating": 554971,
+      "rating": 555021,
       "isCurrentSeason": true,
       "rank": 7
     },
@@ -110,7 +110,7 @@
       "wars": 172082,
       "raids": 25756,
       "season": 34,
-      "rating": 345059,
+      "rating": 345389,
       "isCurrentSeason": true,
       "rank": 8
     },
@@ -161,12 +161,12 @@
       "name": "Cirrus",
       "prefix": "Crrs",
       "level": 104,
-      "xpPercent": 72,
+      "xpPercent": 73,
       "territories": 0,
       "wars": 15528,
       "raids": 10001,
       "season": 34,
-      "rating": 51025,
+      "rating": 51435,
       "isCurrentSeason": true,
       "rank": 12
     },
